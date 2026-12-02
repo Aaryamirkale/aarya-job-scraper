@@ -1,5 +1,195 @@
 [
   {
+    "title": "Senior Applied Data Scientist",
+    "company": "ExtraHop",
+    "link": "https://www.linkedin.com/jobs/view/senior-applied-data-scientist-at-extrahop-4465866012?position=8&pageNum=0&refId=TeS4EMVGGZEet29vSsZvow%3D%3D&trackingId=tV1YaKXLdX3iEcVET%2FpzGw%3D%3D",
+    "location": "Seattle, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "HealthPartners",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-healthpartners-4495133697?position=11&pageNum=0&refId=TeS4EMVGGZEet29vSsZvow%3D%3D&trackingId=YKICCzDjjG6xPoNc788OBQ%3D%3D",
+    "location": "Bloomington, MN",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Machine Learning Engineer, Transaction Risk",
+    "company": "Stripe",
+    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-transaction-risk-at-stripe-4489610106?position=2&pageNum=0&refId=lkkgqulVl81O9WvP%2F%2F5alQ%3D%3D&trackingId=pbTWRJGPln2ygGit4oljzA%3D%3D",
+    "location": "Seattle, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Staff Machine Learning Engineer, New Ventures",
+    "company": "Socure",
+    "link": "https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-new-ventures-at-socure-4497034710?position=4&pageNum=0&refId=lkkgqulVl81O9WvP%2F%2F5alQ%3D%3D&trackingId=IOwqZFRKve8uIFpaqbehJg%3D%3D",
+    "location": "Seattle, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Sr. AI/ML Engineer",
+    "company": "Commence",
+    "link": "https://www.linkedin.com/jobs/view/sr-ai-ml-engineer-at-commence-4496669260?position=5&pageNum=0&refId=lkkgqulVl81O9WvP%2F%2F5alQ%3D%3D&trackingId=EVNrlmnK9BdZze0qljFmOA%3D%3D",
+    "location": "Virginia Beach, VA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Senior AI Engineer (Camgian Labs)",
+    "company": "Camgian",
+    "link": "https://www.linkedin.com/jobs/view/senior-ai-engineer-camgian-labs-at-camgian-4496628419?position=11&pageNum=0&refId=lkkgqulVl81O9WvP%2F%2F5alQ%3D%3D&trackingId=uCxDJCVGfxAHZ6XpRNx9AA%3D%3D",
+    "location": "Huntsville, AL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Data Engineer, Amazon Customer Service",
+    "company": "Amazon",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-amazon-customer-service-at-amazon-4496731493?position=1&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=FhMk4x78a%2FjwIqnhkeaxBg%3D%3D",
+    "location": "Seattle, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Senior Data Engineer Databricks - Remote - USA",
+    "company": "FullStack",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-engineer-databricks-remote-usa-at-fullstack-4497236761?position=3&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=jyFwCNytg4rw2k4lzt0TZA%3D%3D",
+    "location": "Miami, FL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Senior Data Engineer",
+    "company": "UnitedHealth Group",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-unitedhealth-group-4497251314?position=4&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=ZaNAhmKdU3arxi%2B6JrtFmg%3D%3D",
+    "location": "Eden Prairie, MN",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Minutehouse",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-at-minutehouse-4496921054?position=6&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=l9OGPhEX5Rm2OpA2hrdHoQ%3D%3D",
+    "location": "Indianapolis, IN",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Data Engineer 2/3 *",
+    "company": "Northrop Grumman",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-2-3-at-northrop-grumman-4495139644?position=8&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=LEKen9mJZymYZt%2BU0GhVAA%3D%3D",
+    "location": "Roy, UT",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Consultant, Databricks Data Engineer",
+    "company": "Guidehouse",
+    "link": "https://www.linkedin.com/jobs/view/consultant-databricks-data-engineer-at-guidehouse-4497248020?position=9&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=CiwWhQtMJn0oUCfvi0gAqw%3D%3D",
+    "location": "San Antonio, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Data Engineer \u2013 Data/ETL",
+    "company": "UST",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-%E2%80%93-data-etl-at-ust-4494899564?position=10&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=wt1sXx0Wn8LGU4Uce7i%2BrQ%3D%3D",
+    "location": "Atlanta, GA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Senior Data Engineer",
+    "company": "Thumbtack",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-thumbtack-4496784620?position=12&pageNum=0&refId=dk%2FuyFvUmuSyxhojfGLaxg%3D%3D&trackingId=I%2BnFG4zinOZms9MKw%2FW7eQ%3D%3D",
+    "location": "San Francisco, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Sr Clinical Data Analyst",
+    "company": "University Hospitals",
+    "link": "https://www.linkedin.com/jobs/view/sr-clinical-data-analyst-at-university-hospitals-4497260736?position=2&pageNum=0&refId=xyADuIKWR55k%2BNYL4tMzrA%3D%3D&trackingId=b0rfmJyYXDBTCa1HRryLZw%3D%3D",
+    "location": "Greater Cleveland",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Medical Data Analyst",
+    "company": "RWD Consulting, LLC",
+    "link": "https://www.linkedin.com/jobs/view/medical-data-analyst-at-rwd-consulting-llc-4496623889?position=3&pageNum=0&refId=xyADuIKWR55k%2BNYL4tMzrA%3D%3D&trackingId=KDpKNALg%2BDr%2FF2dSDfAR4Q%3D%3D",
+    "location": "Fort Belvoir, VA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Senior Data Analyst (Pharmacy & Health)",
+    "company": "Albertsons Companies",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-pharmacy-health-at-albertsons-companies-4497244991?position=7&pageNum=0&refId=xyADuIKWR55k%2BNYL4tMzrA%3D%3D&trackingId=Nwr9Ly%2BrhwfxhJmyj9TBvw%3D%3D",
+    "location": "Boise, ID",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Senior Clinical Data Analyst",
+    "company": "InnovAge",
+    "link": "https://www.linkedin.com/jobs/view/senior-clinical-data-analyst-at-innovage-4497248068?position=8&pageNum=0&refId=xyADuIKWR55k%2BNYL4tMzrA%3D%3D&trackingId=jgj%2BEwKyVJVGjWuA6z4%2F3g%3D%3D",
+    "location": "Denver, CO",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
+    "title": "Clinical Data Analyst Exempt",
+    "company": "AdventHealth",
+    "link": "https://www.linkedin.com/jobs/view/clinical-data-analyst-exempt-at-adventhealth-4497250225?position=9&pageNum=0&refId=xyADuIKWR55k%2BNYL4tMzrA%3D%3D&trackingId=8YzU8b25S5hmr7Djt2fBkg%3D%3D",
+    "location": "Orange City, FL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-02 15:00 UTC"
+  },
+  {
     "title": "Senior Data Scientist, ML\u2014 Fraud Prevention",
     "company": "Adobe",
     "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-ml%E2%80%94-fraud-prevention-at-adobe-4487689631?position=6&pageNum=0&refId=JTqgojfmj7qpvVHrmcHokQ%3D%3D&trackingId=JCJAuHVBXLJRTyQ%2B6JaeOg%3D%3D",
@@ -2808,195 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Data Scientist I - Windreich Department of AI & Human Health",
-    "company": "Mount Sinai Health System",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-i-windreich-department-of-ai-human-health-at-mount-sinai-health-system-4494057951?position=4&pageNum=0&refId=%2B%2Fc1jT84pHvxdrgkGFjmdQ%3D%3D&trackingId=wzsEZww5Qb3DQ2Pn3dVFJQ%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Data Scientist II",
-    "company": "University of Pittsburgh",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-ii-at-university-of-pittsburgh-4493933438?position=5&pageNum=0&refId=%2B%2Fc1jT84pHvxdrgkGFjmdQ%3D%3D&trackingId=vyFvJv1tss3B%2F96g9F5FKw%3D%3D",
-    "location": "Pittsburgh, PA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Senior Clinical Data Scientist \u2013 Imaging & Real-World Data",
-    "company": "SciPro",
-    "link": "https://www.linkedin.com/jobs/view/senior-clinical-data-scientist-%E2%80%93-imaging-real-world-data-at-scipro-4494017124?position=6&pageNum=0&refId=%2B%2Fc1jT84pHvxdrgkGFjmdQ%3D%3D&trackingId=%2FkwIUEnFBA0k51zweODs3g%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Senior Data Scientist, Computational Biology/Cancer Genomics, AI/ML",
-    "company": "Merck",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-computational-biology-cancer-genomics-ai-ml-at-merck-4493913637?position=10&pageNum=0&refId=%2B%2Fc1jT84pHvxdrgkGFjmdQ%3D%3D&trackingId=y7N4JvCndCRwpNqTYXVkQw%3D%3D",
-    "location": "Boston, MA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Clinical Research Data Scientist and Informatics Lead",
-    "company": "University of Pittsburgh",
-    "link": "https://www.linkedin.com/jobs/view/clinical-research-data-scientist-and-informatics-lead-at-university-of-pittsburgh-4493924958?position=11&pageNum=0&refId=%2B%2Fc1jT84pHvxdrgkGFjmdQ%3D%3D&trackingId=x%2FZrQlpMo0gfw%2FTceqUz5Q%3D%3D",
-    "location": "Pittsburgh, PA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Senior Digital Product Analyst (Remote, OH)",
-    "company": "First Citizens Bank",
-    "link": "https://www.linkedin.com/jobs/view/senior-digital-product-analyst-remote-oh-at-first-citizens-bank-4493992217?position=5&pageNum=0&refId=Q7GcqY%2Fsevhlv0Y9DgsDIw%3D%3D&trackingId=u6Tp%2FX6deatzdGLlu0ldFg%3D%3D",
-    "location": "Ohio, United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Senior Digital Product Analyst (Remote, NC)",
-    "company": "First Citizens Bank",
-    "link": "https://www.linkedin.com/jobs/view/senior-digital-product-analyst-remote-nc-at-first-citizens-bank-4493987316?position=11&pageNum=0&refId=Q7GcqY%2Fsevhlv0Y9DgsDIw%3D%3D&trackingId=8L7eqlupeGHb2ualonKuWw%3D%3D",
-    "location": "Raleigh, NC",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Research Scientist - RTKs",
-    "company": "BioSpace",
-    "link": "https://www.linkedin.com/jobs/view/research-scientist-rtks-at-biospace-4493990419?position=1&pageNum=0&refId=rejWKhA38ipfEvHMBhR%2F1w%3D%3D&trackingId=VEY%2BOO%2FKXgse7WHNgFJ4Ow%3D%3D",
-    "location": "Durham, NC",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Research Scientist, Robotics",
-    "company": "Tutor",
-    "link": "https://www.linkedin.com/jobs/view/research-scientist-robotics-at-tutor-4492650323?position=7&pageNum=0&refId=rejWKhA38ipfEvHMBhR%2F1w%3D%3D&trackingId=kqkYNkvfqDw5K1HihUMsxg%3D%3D",
-    "location": "San Francisco, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Research Scientist - Albers Lab",
-    "company": "Massachusetts General Hospital",
-    "link": "https://www.linkedin.com/jobs/view/research-scientist-albers-lab-at-massachusetts-general-hospital-4494121116?position=11&pageNum=0&refId=rejWKhA38ipfEvHMBhR%2F1w%3D%3D&trackingId=ec08CeTwALKb0IFk93NuxA%3D%3D",
-    "location": "Boston, MA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Research Scientist, School of Medicine, Radiology",
-    "company": "Boston University",
-    "link": "https://www.linkedin.com/jobs/view/research-scientist-school-of-medicine-radiology-at-boston-university-4493969005?position=12&pageNum=0&refId=rejWKhA38ipfEvHMBhR%2F1w%3D%3D&trackingId=xR78T09KiKx9SB2QnAPoFA%3D%3D",
-    "location": "Boston, MA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 13:29 UTC"
-  },
-  {
-    "title": "Data Scientist 1",
-    "company": "Enterprise Fleet Management",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-1-at-enterprise-fleet-management-4494023909?position=1&pageNum=0&refId=yAjYmTYDUuo34B34x703Zg%3D%3D&trackingId=gUTFk7isJcG4KF9S8XBbAA%3D%3D",
-    "location": "St Louis, MO",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
-  },
-  {
-    "title": "Data Scientist Level 3",
-    "company": "IntelliGenesis LLC\u00ae",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-level-3-at-intelligenesis-llc%C2%AE-4493917749?position=3&pageNum=0&refId=yAjYmTYDUuo34B34x703Zg%3D%3D&trackingId=xpYMLS55yL5GWR9ytrpAKA%3D%3D",
-    "location": "Honolulu, HI",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
-  },
-  {
-    "title": "Senior Data Scientist \u2013 Entertainment Intelligence",
-    "company": "Screen Engine/ASI",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-%E2%80%93-entertainment-intelligence-at-screen-engine-asi-4493792616?position=6&pageNum=0&refId=yAjYmTYDUuo34B34x703Zg%3D%3D&trackingId=32i%2F3urPlxh95csPfTlPWg%3D%3D",
-    "location": "Los Angeles, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
-  },
-  {
-    "title": "Senior Associate, Data Science - Consumer Credit Risk Models and Data",
-    "company": "Capital One",
-    "link": "https://www.linkedin.com/jobs/view/senior-associate-data-science-consumer-credit-risk-models-and-data-at-capital-one-4379219944?position=12&pageNum=0&refId=yAjYmTYDUuo34B34x703Zg%3D%3D&trackingId=neA5dh1MKzVyilnBiH0B5A%3D%3D",
-    "location": "McLean, VA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
-  },
-  {
-    "title": "Machine Learning Engineer - Income Insights",
-    "company": "Plaid",
-    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-income-insights-at-plaid-4486127363?position=1&pageNum=0&refId=%2Fc4kvfQLB2MS06CqGDxZbQ%3D%3D&trackingId=uOGs%2Bj9bl7JeXWBkYlA3OQ%3D%3D",
-    "location": "New York City Metropolitan Area",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
-  },
-  {
-    "title": "Machine Learning Engineer 4 (IC)",
-    "company": "Capital One",
-    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-4-ic-at-capital-one-4493653947?position=2&pageNum=0&refId=%2Fc4kvfQLB2MS06CqGDxZbQ%3D%3D&trackingId=plGwMTZEE800JjQmIgnLQA%3D%3D",
-    "location": "McLean, VA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
-  },
-  {
-    "title": "Machine Learning Engineer (Foundation Models & Personalization)",
-    "company": "Eight Sleep",
-    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-foundation-models-personalization-at-eight-sleep-4494027029?position=6&pageNum=0&refId=%2Fc4kvfQLB2MS06CqGDxZbQ%3D%3D&trackingId=653nSE2zANt6foRQfu7tCw%3D%3D",
-    "location": "San Francisco, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
-  },
-  {
-    "title": "Machine Learning Engineer II",
-    "company": "Chewy",
-    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-ii-at-chewy-4493922730?position=11&pageNum=0&refId=%2Fc4kvfQLB2MS06CqGDxZbQ%3D%3D&trackingId=DVrLMDHHHQaSi5M2ZnjEiQ%3D%3D",
-    "location": "Plantation, FL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-24 02:05 UTC"
   }
 ]
