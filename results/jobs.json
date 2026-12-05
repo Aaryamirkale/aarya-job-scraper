@@ -1,5 +1,75 @@
 [
   {
+    "title": "Data Scientist",
+    "company": "KLAS Research",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-klas-research-4497563919?position=2&pageNum=0&refId=6GZuRgBYDH%2Fahrw3RJ48JA%3D%3D&trackingId=Jdk7C%2FIdLGiojWhAiVw0LA%3D%3D",
+    "location": "Pleasant Grove, UT",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-05 02:50 UTC"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Graham Technologies",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-graham-technologies-4498597407?position=12&pageNum=0&refId=9Fr%2FoOCO0fyBOEkb7Yl5kw%3D%3D&trackingId=yNmUDQ2eOi4hfRs22PZFIg%3D%3D",
+    "location": "Tampa, FL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-05 02:50 UTC"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Cortechs.ai",
+    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-cortechs-ai-4497537412?position=7&pageNum=0&refId=%2BWhsl0g36bcKpFXumQmceA%3D%3D&trackingId=rQ9i1sEdc%2Fj5X6HfG6yhWg%3D%3D",
+    "location": "North Carolina, United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-05 02:50 UTC"
+  },
+  {
+    "title": "PHSO Senior Data Analyst FQHC",
+    "company": "Baptist Health",
+    "link": "https://www.linkedin.com/jobs/view/phso-senior-data-analyst-fqhc-at-baptist-health-4498817885?position=6&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=0NTlBHJC6iumnUfEBIZfDw%3D%3D",
+    "location": "Little Rock, AR",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-05 02:50 UTC"
+  },
+  {
+    "title": "Data Analyst - Care Coordination/School Initiatives",
+    "company": "CHOC Children's",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-care-coordination-school-initiatives-at-choc-children-s-4498807425?position=8&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=mN8qpRPKZRaNXxW04J%2FSHQ%3D%3D",
+    "location": "Orange, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-05 02:50 UTC"
+  },
+  {
+    "title": "Trauma Data Analyst | Full-Time",
+    "company": "Meritus Health",
+    "link": "https://www.linkedin.com/jobs/view/trauma-data-analyst-full-time-at-meritus-health-4498834266?position=10&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=xaRRyvjirWr31sI%2FLIq4FA%3D%3D",
+    "location": "Hagerstown, MD",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-05 02:50 UTC"
+  },
+  {
+    "title": "Utilization Management Data Analyst",
+    "company": "Trillium Health Resources",
+    "link": "https://www.linkedin.com/jobs/view/utilization-management-data-analyst-at-trillium-health-resources-4498591079?position=11&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=I0vgrM%2FoDV19WU%2FpNJLTmQ%3D%3D",
+    "location": "North Carolina, United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-05 02:50 UTC"
+  },
+  {
     "title": "Data Scientist-Mid",
     "company": "Iron EagleX, Inc.",
     "link": "https://www.linkedin.com/jobs/view/data-scientist-mid-at-iron-eaglex-inc-4498517749?position=7&pageNum=0&refId=cvhxJGUf3EEhU8BfHiuREA%3D%3D&trackingId=0eHaryb2bosOc5dhxPFtJg%3D%3D",
@@ -2924,76 +2994,6 @@
     "company": "Kyndryl",
     "link": "https://www.linkedin.com/jobs/view/associate-director-data-science-at-kyndryl-4494910337?position=4&pageNum=0&refId=wyK2oRZXVHCvk7XFMx4WIg%3D%3D&trackingId=7c0qnJla5DhSlKrNmxQsKw%3D%3D",
     "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-25 19:05 UTC"
-  },
-  {
-    "title": "Data Scientist Lead",
-    "company": "FIS",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-lead-at-fis-4487029195?position=7&pageNum=0&refId=wyK2oRZXVHCvk7XFMx4WIg%3D%3D&trackingId=4c8VRHtuC6n7BQnYOQeNZw%3D%3D",
-    "location": "Atlanta, GA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-25 19:05 UTC"
-  },
-  {
-    "title": "Sr. Data Scientist I - User Growth",
-    "company": "Redfin",
-    "link": "https://www.linkedin.com/jobs/view/sr-data-scientist-i-user-growth-at-redfin-4485036485?position=8&pageNum=0&refId=wyK2oRZXVHCvk7XFMx4WIg%3D%3D&trackingId=25A7Y3RWiEb7o7elm2xrDg%3D%3D",
-    "location": "Seattle, WA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-25 19:05 UTC"
-  },
-  {
-    "title": "Staff Data Scientist, Ecosystem Health",
-    "company": "Grindr",
-    "link": "https://www.linkedin.com/jobs/view/staff-data-scientist-ecosystem-health-at-grindr-4405258843?position=10&pageNum=0&refId=wyK2oRZXVHCvk7XFMx4WIg%3D%3D&trackingId=Fj%2FUsmonPBnVWWCYj7Bbrw%3D%3D",
-    "location": "Chicago, IL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-25 19:05 UTC"
-  },
-  {
-    "title": "Associate Data Scientist",
-    "company": "Manulife",
-    "link": "https://www.linkedin.com/jobs/view/associate-data-scientist-at-manulife-4494937653?position=12&pageNum=0&refId=wyK2oRZXVHCvk7XFMx4WIg%3D%3D&trackingId=uSG0%2FvBYhw2LbrlzSnOYsg%3D%3D",
-    "location": "Boston, MA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-25 19:05 UTC"
-  },
-  {
-    "title": "Senior Machine Learning Engineer, Relevance",
-    "company": "Airbnb",
-    "link": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-relevance-at-airbnb-4487208420?position=10&pageNum=0&refId=Dg0LNBlmBCfwJWg6CA0hnA%3D%3D&trackingId=M7yN3nLHj%2BiTPEspPK2cjg%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-25 19:05 UTC"
-  },
-  {
-    "title": "Senior Data Analyst",
-    "company": "Ascension",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-at-ascension-4494746180?position=3&pageNum=0&refId=ziX6Ntvfdid9XmBx8jgGvw%3D%3D&trackingId=vG19ClEhBdsZe4fnmlSMzA%3D%3D",
-    "location": "Indianapolis, IN",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-11-25 19:05 UTC"
-  },
-  {
-    "title": "Data Analyst",
-    "company": "AVER, LLC",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-aver-llc-4494928810?position=6&pageNum=0&refId=ziX6Ntvfdid9XmBx8jgGvw%3D%3D&trackingId=eIIoyQhzg0qLmTAKviIGRQ%3D%3D",
-    "location": "Washington, DC",
     "source": "LinkedIn",
     "h1b_signal": false,
     "summary": "",
