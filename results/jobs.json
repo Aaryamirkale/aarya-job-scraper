@@ -1,5 +1,165 @@
 [
   {
+    "title": "Data Scientist",
+    "company": "PayPal",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-paypal-4502620169?position=1&pageNum=0&refId=73vVeopWribPGAarvMC23Q%3D%3D&trackingId=z3yfZR7EkKVf87JSeBgyJg%3D%3D",
+    "location": "Chicago, IL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Data Scientist - E2",
+    "company": "Lockheed Martin",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-e2-at-lockheed-martin-4500727959?position=5&pageNum=0&refId=73vVeopWribPGAarvMC23Q%3D%3D&trackingId=6lOEIYLx2coV5dUQMrlOig%3D%3D",
+    "location": "Grand Prairie, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Associate Data Scientist",
+    "company": "Labcorp",
+    "link": "https://www.linkedin.com/jobs/view/associate-data-scientist-at-labcorp-4502767912?position=6&pageNum=0&refId=73vVeopWribPGAarvMC23Q%3D%3D&trackingId=e%2B%2BnDnk64gdiAA5UoFEBjw%3D%3D",
+    "location": "Lansing, MI",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Data Scientist [Multiple Positions Available]",
+    "company": "JPMorganChase",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-multiple-positions-available-at-jpmorganchase-4502619216?position=8&pageNum=0&refId=73vVeopWribPGAarvMC23Q%3D%3D&trackingId=%2Fbz9KRRgceORZuj4BxfTpg%3D%3D",
+    "location": "Jersey City, NJ",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Senior Data Scientist",
+    "company": "Method",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-method-4502777651?position=9&pageNum=0&refId=73vVeopWribPGAarvMC23Q%3D%3D&trackingId=SYbuHj%2Fdral3Ee1xKRsptg%3D%3D",
+    "location": "Austin, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Data Scientist III, Behavioral Marketing Analytics & Customer Insights",
+    "company": "Thermo Fisher Scientific",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-iii-behavioral-marketing-analytics-customer-insights%E2%80%AF-at-thermo-fisher-scientific-4500371647?position=11&pageNum=0&refId=73vVeopWribPGAarvMC23Q%3D%3D&trackingId=G%2BPP4Bwn1ryxSECPdwTurg%3D%3D",
+    "location": "Carlsbad, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Sr. Data Engineer, ACE RTX",
+    "company": "Amazon",
+    "link": "https://www.linkedin.com/jobs/view/sr-data-engineer-ace-rtx-at-amazon-4502648849?position=2&pageNum=0&refId=6hEHucye0NoBcWxrwy%2BdfQ%3D%3D&trackingId=FodOUdIMxvPGFY%2BsvR%2F24w%3D%3D",
+    "location": "Redmond, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Data Engineer Senior",
+    "company": "University of Michigan",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-senior-at-university-of-michigan-4502704639?position=5&pageNum=0&refId=6hEHucye0NoBcWxrwy%2BdfQ%3D%3D&trackingId=Jkgmr3%2BRAnHk7LwnNyJvlw%3D%3D",
+    "location": "Ann Arbor, MI",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Sr AWS Data Engineer",
+    "company": "Cognizant",
+    "link": "https://www.linkedin.com/jobs/view/sr-aws-data-engineer-at-cognizant-4501871752?position=6&pageNum=0&refId=6hEHucye0NoBcWxrwy%2BdfQ%3D%3D&trackingId=2mOc8Cze5Y55fomDeKlh9g%3D%3D",
+    "location": "Charlotte, NC",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Databricks Data Engineer - Future Roles  - US (Multiple Levels)",
+    "company": "SunnyData",
+    "link": "https://www.linkedin.com/jobs/view/databricks-data-engineer-future-roles-us-multiple-levels-at-sunnydata-4501854266?position=7&pageNum=0&refId=6hEHucye0NoBcWxrwy%2BdfQ%3D%3D&trackingId=oCd7l0YOGo%2F07SQuai4ruw%3D%3D",
+    "location": "Boston, KY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Senior Data Engineer - Microsoft Fabric",
+    "company": "Black & Veatch",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-engineer-microsoft-fabric-at-black-veatch-4502789432?position=8&pageNum=0&refId=6hEHucye0NoBcWxrwy%2BdfQ%3D%3D&trackingId=o7%2FPFTp3KbO6h7hAhpYhBQ%3D%3D",
+    "location": "Houston, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Nichd Data Scientist",
+    "company": "Axle",
+    "link": "https://www.linkedin.com/jobs/view/nichd-data-scientist-at-axle-4501824727?position=5&pageNum=0&refId=Jiren7ZLhCXpTcbk1f480g%3D%3D&trackingId=yJyvw%2FmXyhnfxI77QUhOzw%3D%3D",
+    "location": "Bethesda, MD",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Senior Data Scientist - Lymphoma Myeloma",
+    "company": "UT MD Anderson",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-lymphoma-myeloma-at-ut-md-anderson-4502776577?position=6&pageNum=0&refId=Jiren7ZLhCXpTcbk1f480g%3D%3D&trackingId=iEj8WXr3SXpcaT84gFJyVg%3D%3D",
+    "location": "Houston, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Data Scientist II",
+    "company": "AdventHealth",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-ii-at-adventhealth-4502785476?position=8&pageNum=0&refId=Jiren7ZLhCXpTcbk1f480g%3D%3D&trackingId=%2BAXFFUKZsuRWcyJu4w88bQ%3D%3D",
+    "location": "Orlando, FL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Data Scientist III",
+    "company": "Centene Corporation",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-iii-at-centene-corporation-4502786491?position=12&pageNum=0&refId=Jiren7ZLhCXpTcbk1f480g%3D%3D&trackingId=pHe5UQD9v6biv6oz2ZDGKQ%3D%3D",
+    "location": "Missouri, United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
+    "title": "Senior Applied Scientist, Demand Enablement Product Operations and Tech",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10630475/senior-applied-scientist-demand-enablement-product-operations-and-tech",
+    "location": "US, NY, New York",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "Demand Enablement, Product, Operations and Tech (DEPOT) multi-agent diagnostic system already tells support teams and advertisers why a campaign is under-delivering and what to fix. It has cut case re",
+    "found_at": "2026-12-16 05:51 UTC"
+  },
+  {
     "title": "Business Intelligence Analyst",
     "company": "FWI (FedWriters, Inc.)",
     "link": "https://www.linkedin.com/jobs/view/business-intelligence-analyst-at-fwi-fedwriters-inc-4502286125?position=4&pageNum=0&refId=4Dt2gyT79tunaozCdkMlzQ%3D%3D&trackingId=PWRYPiA6asNnxTQknlny%2Fg%3D%3D",
@@ -2838,165 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-05 11:42 UTC"
-  },
-  {
-    "title": "Senior AI/ML Engineer - 2406079",
-    "company": "Optum",
-    "link": "https://www.linkedin.com/jobs/view/senior-ai-ml-engineer-2406079-at-optum-4498837124?position=2&pageNum=0&refId=mKXMwV4lXyh%2BMY1%2F6FMaRA%3D%3D&trackingId=b4hAjomfJs%2FjDDtc1ZPYwg%3D%3D",
-    "location": "Eden Prairie, MN",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 11:42 UTC"
-  },
-  {
-    "title": "Machine Learning Engineer",
-    "company": "Amoha Recruitment Services LLC",
-    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-amoha-recruitment-services-llc-4498594615?position=6&pageNum=0&refId=mKXMwV4lXyh%2BMY1%2F6FMaRA%3D%3D&trackingId=LgvhV6Dhq6zFrt%2FYZjQ1SA%3D%3D",
-    "location": "Austin, TX",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 11:42 UTC"
-  },
-  {
-    "title": "Senior Data Analyst",
-    "company": "Atlantis Casino Resort Spa",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-at-atlantis-casino-resort-spa-4497701234?position=10&pageNum=0&refId=3asOP%2BeY8OKc7tTWQ0q%2Fdg%3D%3D&trackingId=3%2BfaHDkfcHR4FmjkOUfMjQ%3D%3D",
-    "location": "Reno, NV",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 11:42 UTC"
-  },
-  {
-    "title": "Azure AI/ML Engineer",
-    "company": "Tata Consultancy Services",
-    "link": "https://www.linkedin.com/jobs/view/azure-ai-ml-engineer-at-tata-consultancy-services-4461934161?position=11&pageNum=0&refId=XVIuQ%2B9cNiT37COyJryViQ%3D%3D&trackingId=3I3jgADLQPGU2VioGdEByw%3D%3D",
-    "location": "Bellevue, WA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 11:42 UTC"
-  },
-  {
-    "title": "Analytics Engineer, Finance",
-    "company": "Rain",
-    "link": "https://www.linkedin.com/jobs/view/analytics-engineer-finance-at-rain-4489255880?position=2&pageNum=0&refId=pLWsd8K09W5SlLMOCwgZfA%3D%3D&trackingId=kLnZeo07wMSnyL%2FsjLFJ2A%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 11:42 UTC"
-  },
-  {
-    "title": "Analytics Engineer II",
-    "company": "Milwaukee Tool",
-    "link": "https://www.linkedin.com/jobs/view/analytics-engineer-ii-at-milwaukee-tool-4498839359?position=6&pageNum=0&refId=pLWsd8K09W5SlLMOCwgZfA%3D%3D&trackingId=QagN0i3EXUpZ6wLTeYWmqg%3D%3D",
-    "location": "Brookfield, WI",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 11:42 UTC"
-  },
-  {
-    "title": "Associate Research Scientist, Statistical Programming (Contractor)",
-    "company": "Flatiron Health",
-    "link": "https://flatiron.com/careers/open-positions/job?gh_jid=8429475",
-    "location": "Durham office",
-    "source": "Direct (Flatiron Health)",
-    "h1b_signal": true,
-    "summary": "<p>Reimagine the infrastructure of cancer care within a community that values integrity, inspires growth, and is uniquely positioned to create a more modern, connected oncology ecosystem.&nbsp;</p>\n<p",
-    "found_at": "2026-12-05 11:43 UTC"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "KLAS Research",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-klas-research-4497563919?position=2&pageNum=0&refId=6GZuRgBYDH%2Fahrw3RJ48JA%3D%3D&trackingId=Jdk7C%2FIdLGiojWhAiVw0LA%3D%3D",
-    "location": "Pleasant Grove, UT",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 02:50 UTC"
-  },
-  {
-    "title": "Data Analyst",
-    "company": "Graham Technologies",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-graham-technologies-4498597407?position=12&pageNum=0&refId=9Fr%2FoOCO0fyBOEkb7Yl5kw%3D%3D&trackingId=yNmUDQ2eOi4hfRs22PZFIg%3D%3D",
-    "location": "Tampa, FL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 02:50 UTC"
-  },
-  {
-    "title": "Machine Learning Engineer",
-    "company": "Cortechs.ai",
-    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-cortechs-ai-4497537412?position=7&pageNum=0&refId=%2BWhsl0g36bcKpFXumQmceA%3D%3D&trackingId=rQ9i1sEdc%2Fj5X6HfG6yhWg%3D%3D",
-    "location": "North Carolina, United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 02:50 UTC"
-  },
-  {
-    "title": "PHSO Senior Data Analyst FQHC",
-    "company": "Baptist Health",
-    "link": "https://www.linkedin.com/jobs/view/phso-senior-data-analyst-fqhc-at-baptist-health-4498817885?position=6&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=0NTlBHJC6iumnUfEBIZfDw%3D%3D",
-    "location": "Little Rock, AR",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 02:50 UTC"
-  },
-  {
-    "title": "Data Analyst - Care Coordination/School Initiatives",
-    "company": "CHOC Children's",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-care-coordination-school-initiatives-at-choc-children-s-4498807425?position=8&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=mN8qpRPKZRaNXxW04J%2FSHQ%3D%3D",
-    "location": "Orange, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 02:50 UTC"
-  },
-  {
-    "title": "Trauma Data Analyst | Full-Time",
-    "company": "Meritus Health",
-    "link": "https://www.linkedin.com/jobs/view/trauma-data-analyst-full-time-at-meritus-health-4498834266?position=10&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=xaRRyvjirWr31sI%2FLIq4FA%3D%3D",
-    "location": "Hagerstown, MD",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 02:50 UTC"
-  },
-  {
-    "title": "Utilization Management Data Analyst",
-    "company": "Trillium Health Resources",
-    "link": "https://www.linkedin.com/jobs/view/utilization-management-data-analyst-at-trillium-health-resources-4498591079?position=11&pageNum=0&refId=kMi2aLHN0i8l%2B02z21ryZw%3D%3D&trackingId=I0vgrM%2FoDV19WU%2FpNJLTmQ%3D%3D",
-    "location": "North Carolina, United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-05 02:50 UTC"
-  },
-  {
-    "title": "Data Scientist-Mid",
-    "company": "Iron EagleX, Inc.",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-mid-at-iron-eaglex-inc-4498517749?position=7&pageNum=0&refId=cvhxJGUf3EEhU8BfHiuREA%3D%3D&trackingId=0eHaryb2bosOc5dhxPFtJg%3D%3D",
-    "location": "Tampa, FL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-04 20:38 UTC"
-  },
-  {
-    "title": "Senior Data Scientist",
-    "company": "Spring Health",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-spring-health-4480618287?position=11&pageNum=0&refId=cvhxJGUf3EEhU8BfHiuREA%3D%3D&trackingId=7U0zLDGW%2B8bn5rtYljIdYw%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-04 20:38 UTC"
   }
 ]
