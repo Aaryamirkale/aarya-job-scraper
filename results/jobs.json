@@ -1,5 +1,105 @@
 [
   {
+    "title": "Data Analyst I or II",
+    "company": "Blue Cross of Idaho",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-i-or-ii-at-blue-cross-of-idaho-4504582457?position=2&pageNum=0&refId=bgjfUjiU8wm%2FdsEQz9G%2FwQ%3D%3D&trackingId=uWupFxnqKK0HfKaY8PFkwQ%3D%3D",
+    "location": "Meridian, ID",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Data Analyst I",
+    "company": "Superworq",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-i-at-superworq-4503674322?position=10&pageNum=0&refId=bgjfUjiU8wm%2FdsEQz9G%2FwQ%3D%3D&trackingId=%2FuRGgfvW4w0tvatGnfGvhg%3D%3D",
+    "location": "United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Machine Learning Engineer (Remote)",
+    "company": "7Seventy Recruiting",
+    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-remote-at-7seventy-recruiting-4502563360?position=7&pageNum=0&refId=7bhp6vCJNh9WrR3ouiJBfw%3D%3D&trackingId=TeKjNY8gYQ7obBvlYc4nyw%3D%3D",
+    "location": "United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Netrolynx AI",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-netrolynx-ai-4502881686?position=8&pageNum=0&refId=UjOz6NSi4ds4PP7aWJOxxA%3D%3D&trackingId=9TQYgiU4QVFibavzfXRCPQ%3D%3D",
+    "location": "United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Data Scientist, Bioengineering",
+    "company": "Merge Labs",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-bioengineering-at-merge-labs-4460239400?position=10&pageNum=0&refId=UjOz6NSi4ds4PP7aWJOxxA%3D%3D&trackingId=XQkPV96GdyPt%2BOb1mgbaeQ%3D%3D",
+    "location": "Brisbane, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Senior Research Scientist, Generative AI, DeepMind",
+    "company": "Google DeepMind",
+    "link": "https://www.linkedin.com/jobs/view/senior-research-scientist-generative-ai-deepmind-at-google-deepmind-4503667729?position=4&pageNum=0&refId=3dernugi%2Bj09NnnlgUH4HQ%3D%3D&trackingId=DPssD3pB1uMvJ2TCjEUlAA%3D%3D",
+    "location": "Mountain View, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Applied Scientist \u2013 Dexterous Manipulation with Imitation and Reinforcement Lear",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10634157/applied-scientist-dexterous-manipulation-with-imitation-and-reinforcement-learning-rivr-rivr",
+    "location": "CH, Zurich",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "The hand you choose decides which problems you can solve. You'll help us choose the right one, and teach it to handle packages and gates on real delivery routes. RIVR builds autonomous wheeled-legged",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Applied Scientist \u2013 Reinforcement Learning for Mobile Loco-Manipulation, RIVR, R",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10634151/applied-scientist-reinforcement-learning-for-mobile-loco-manipulation-rivr-rivr",
+    "location": "CH, Zurich",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "A delivery isn't done when the robot reaches the street. Somewhere on the route there's a gate to open or a package to place. You'll help our robots do that, using reinforcement learning on a mobile m",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Senior Applied Scientist, Robot Learning for Locomotion at Fleet Scale, RIVR, RI",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10634147/senior-applied-scientist-robot-learning-for-locomotion-at-fleet-scale-rivr-rivr",
+    "location": "CH, Zurich",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "Getting one robot to walk is a research result. Getting a whole fleet to move reliably, every day, on real streets is a different problem. You'll set the technical direction for how we get there. RIVR",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
+    "title": "Applied Scientist \u2013 Reinforcement Learning for Wheeled-Legged Locomotion, RIVR, ",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10634142/applied-scientist-reinforcement-learning-for-wheeled-legged-locomotion-rivr-rivr",
+    "location": "CH, Zurich",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "Our robots already deliver packages on real streets. Making that work across a growing fleet, in every city, season and street layout, is the hard part. You'll train the locomotion policies that make",
+    "found_at": "2026-12-21 14:50 UTC"
+  },
+  {
     "title": "Data Engineer, Cloud",
     "company": "MOBIS Parts America",
     "link": "https://www.linkedin.com/jobs/view/data-engineer-cloud-at-mobis-parts-america-4504541230?position=11&pageNum=0&refId=%2BxTLoQw55lpeHYCYo1kxjw%3D%3D&trackingId=MCdkjUgAU7EBUETwRc4OYQ%3D%3D",
@@ -2894,106 +2994,6 @@
     "company": "MANTECH",
     "link": "https://www.linkedin.com/jobs/view/senior-ai-ml-engineer-at-mantech-4491967526?position=9&pageNum=0&refId=wzu5OfswiG4lfPwhxtsQkw%3D%3D&trackingId=gxGkVBaGXmHjpEuvdR9VDQ%3D%3D",
     "location": "Ashburn, VA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Deloitte",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-deloitte-4475758693?position=7&pageNum=0&refId=KVwwO69028PvcBDMFYriHg%3D%3D&trackingId=wHDDea8YS4lVq7Xoe%2BGTtw%3D%3D",
-    "location": "Arlington, VA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Data and Analytics Engineering Lead, Reinsurance",
-    "company": "Marsh",
-    "link": "https://www.linkedin.com/jobs/view/data-and-analytics-engineering-lead-reinsurance-at-marsh-4458235880?position=9&pageNum=0&refId=KVwwO69028PvcBDMFYriHg%3D%3D&trackingId=7FsF8%2F4jxDxNwW%2FSBzSlfg%3D%3D",
-    "location": "Norwalk, CT",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Data Analyst 2",
-    "company": "UC Davis Health",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-2-at-uc-davis-health-4501553789?position=2&pageNum=0&refId=%2BKClh7I4s4nr3f8OA6diGA%3D%3D&trackingId=aePQLk%2FsMtvFuYFWCQRIBg%3D%3D",
-    "location": "Sacramento, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Clinical Data Analyst",
-    "company": "Piedmont",
-    "link": "https://www.linkedin.com/jobs/view/clinical-data-analyst-at-piedmont-4501732238?position=4&pageNum=0&refId=%2BKClh7I4s4nr3f8OA6diGA%3D%3D&trackingId=fQK%2BeS%2F5%2Bjhd5tMI3%2BUWZw%3D%3D",
-    "location": "Atlanta, GA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Data Analyst (Full Time- Hybrid/Remote)",
-    "company": "North Country Healthcare",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-full-time-hybrid-remote-at-north-country-healthcare-4501599817?position=5&pageNum=0&refId=%2BKClh7I4s4nr3f8OA6diGA%3D%3D&trackingId=9hM8Pee7%2BJYuOQ8Rpry86g%3D%3D",
-    "location": "Lancaster, NH",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Senior Data Analyst Quality and Safety",
-    "company": "Beth Israel Lahey Health",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-quality-and-safety-at-beth-israel-lahey-health-4501714396?position=7&pageNum=0&refId=%2BKClh7I4s4nr3f8OA6diGA%3D%3D&trackingId=fY7w5kt8aYDUHaOckZs9vA%3D%3D",
-    "location": "Burlington, MA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Data Analyst",
-    "company": "Bookmark Medical",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-bookmark-medical-4493234354?position=8&pageNum=0&refId=%2BKClh7I4s4nr3f8OA6diGA%3D%3D&trackingId=hf1U4ePMhF0AxybMA4LseQ%3D%3D",
-    "location": "Nashville, TN",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "RCM Data Analyst I - Hybrid",
-    "company": "Labcorp",
-    "link": "https://www.linkedin.com/jobs/view/rcm-data-analyst-i-hybrid-at-labcorp-4492417309?position=12&pageNum=0&refId=%2BKClh7I4s4nr3f8OA6diGA%3D%3D&trackingId=mdLf9rMWIjYmhkSj%2BA8W%2FQ%3D%3D",
-    "location": "Burlington, NC",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Senior Data Scientist",
-    "company": "Veeva Systems",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-veeva-systems-4484830769?position=3&pageNum=0&refId=ODByXZNUSsoPqtqm2EJSaA%3D%3D&trackingId=dU2OtNDbSQoOBmy9T3GO2g%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-13 05:53 UTC"
-  },
-  {
-    "title": "Data Scientist AI Agents for Scientific and Translational Workflows",
-    "company": "UT MD Anderson",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-ai-agents-for-scientific-and-translational-workflows-at-ut-md-anderson-4501739457?position=9&pageNum=0&refId=ODByXZNUSsoPqtqm2EJSaA%3D%3D&trackingId=lmljsFaOEraijWdlXXfwjw%3D%3D",
-    "location": "Houston, TX",
     "source": "LinkedIn",
     "h1b_signal": false,
     "summary": "",
