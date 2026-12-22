@@ -1,6 +1,96 @@
 [
   {
     "title": "Senior Machine Learning Engineer",
+    "company": "Tebra",
+    "link": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-at-tebra-4505463246?position=2&pageNum=0&refId=uxLjr8FHEdRZxPgxqwr9pw%3D%3D&trackingId=Jk1vnvOJFoXYXONHquNs1g%3D%3D",
+    "location": "Corona del Mar, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Data Engineer I",
+    "company": "Boomi",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-i-at-boomi-4503531953?position=4&pageNum=0&refId=tPbfg6kkCBBxrMtBnD1tag%3D%3D&trackingId=ID%2BI4D31A%2FMCMkU5w1obFA%3D%3D",
+    "location": "Conshohocken, PA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Senior Data Engineer, Data Platform",
+    "company": "Backstory",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-engineer-data-platform-at-backstory-4504480235?position=11&pageNum=0&refId=tPbfg6kkCBBxrMtBnD1tag%3D%3D&trackingId=1bjeC6wZH87N3%2FKNy2XeEA%3D%3D",
+    "location": "San Francisco, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Senior Business Intelligence Analyst",
+    "company": "Peregrine Advisors",
+    "link": "https://www.linkedin.com/jobs/view/senior-business-intelligence-analyst-at-peregrine-advisors-4505417818?position=3&pageNum=0&refId=z7jHXlxzLEW9GstJ%2Fq7RHQ%3D%3D&trackingId=NuXV1o6KCE%2F7CdlD6adxqw%3D%3D",
+    "location": "Washington, DC",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Senior Business Intelligence Analyst",
+    "company": "OPENDataJobs",
+    "link": "https://www.linkedin.com/jobs/view/senior-business-intelligence-analyst-at-opendatajobs-4505185770?position=9&pageNum=0&refId=z7jHXlxzLEW9GstJ%2Fq7RHQ%3D%3D&trackingId=dYa0QQNmxpS4qQ1DpUi30w%3D%3D",
+    "location": "Washington, DC",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Staff Analytics Engineer",
+    "company": "Global Partners LP",
+    "link": "https://www.linkedin.com/jobs/view/staff-analytics-engineer-at-global-partners-lp-4494807099?position=12&pageNum=0&refId=VdA37hyZE%2Bau55fDsIF4aA%3D%3D&trackingId=%2Fl7EqLG%2FMn8yxd2zTUZMOQ%3D%3D",
+    "location": "Auburndale, MA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Data Scientist - HEDIS Member Engagement",
+    "company": "CVS Health",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-hedis-member-engagement-at-cvs-health-4505435971?position=9&pageNum=0&refId=eKbetzipYJDC7GPqcXy2Mg%3D%3D&trackingId=SyMarSqGgZa5rImaZNwMMQ%3D%3D",
+    "location": "New York, NY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Data Scientist - CAHPS Member Engagement",
+    "company": "CVS Health",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-cahps-member-engagement-at-cvs-health-4505461031?position=10&pageNum=0&refId=eKbetzipYJDC7GPqcXy2Mg%3D%3D&trackingId=UtPp4dCiMl0p3ZXEVuz2JQ%3D%3D",
+    "location": "New York, NY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-22 22:54 UTC"
+  },
+  {
+    "title": "Applied Scientist II, Sponsored Products and Brands",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10636048/applied-scientist-ii-sponsored-products-and-brands",
+    "location": "US, NY, New York",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "About Sponsored Products and Brands The Sponsored Products and Brands team at Amazon Ads is re-imagining the advertising landscape through industry leading generative AI technologies, revolutionizing",
+    "found_at": "2026-12-22 22:55 UTC"
+  },
+  {
+    "title": "Senior Machine Learning Engineer",
     "company": "Talener",
     "link": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-at-talener-4494571414?position=1&pageNum=0&refId=u%2BrGKbSdmODNMBvd3XIlTA%3D%3D&trackingId=V6PibVW4dXTcg4A%2BE8zR5A%3D%3D",
     "location": "New York, NY",
@@ -2908,95 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-17 05:35 UTC"
-  },
-  {
-    "title": "Sr Data Analyst",
-    "company": "Crash Champions",
-    "link": "https://www.linkedin.com/jobs/view/sr-data-analyst-at-crash-champions-4502192521?position=1&pageNum=0&refId=NAMyC1bMXNBdfJYBAh2pAw%3D%3D&trackingId=l%2FvXA4D8l1YGRQUjw82dQw%3D%3D",
-    "location": "Westmont, IL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Senior Business Data Analyst - Remote",
-    "company": "TalentHop",
-    "link": "https://www.linkedin.com/jobs/view/senior-business-data-analyst-remote-at-talenthop-4501159020?position=2&pageNum=0&refId=NAMyC1bMXNBdfJYBAh2pAw%3D%3D&trackingId=Ys6Z5MmE9gPAsjo5XjDrnQ%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Enterprise Data Analyst 2",
-    "company": "Five Star Bank",
-    "link": "https://www.linkedin.com/jobs/view/enterprise-data-analyst-2-at-five-star-bank-4494397315?position=3&pageNum=0&refId=NAMyC1bMXNBdfJYBAh2pAw%3D%3D&trackingId=FY1bpY4Qqdr7mp6Pli4nZw%3D%3D",
-    "location": "Buffalo, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Senior Data and Business Intelligence Analyst",
-    "company": "Ledgent Technology",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-and-business-intelligence-analyst-at-ledgent-technology-4502144420?position=8&pageNum=0&refId=NAMyC1bMXNBdfJYBAh2pAw%3D%3D&trackingId=FbVrAnltWZRso56yBzJnbg%3D%3D",
-    "location": "Mendota Heights, MN",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Senior Data Analyst",
-    "company": "Tompkins Bank & Trust",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-at-tompkins-bank-trust-4503236575?position=10&pageNum=0&refId=NAMyC1bMXNBdfJYBAh2pAw%3D%3D&trackingId=%2Fp0RntF7CDTQiPW6opVTiA%3D%3D",
-    "location": "Ithaca, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Senior Product Data Analyst \u2013 Business Intelligence (SQL & GCP)",
-    "company": "HTC Global Services",
-    "link": "https://www.linkedin.com/jobs/view/senior-product-data-analyst-%E2%80%93-business-intelligence-sql-gcp-at-htc-global-services-4502184877?position=4&pageNum=0&refId=XsUYJGK41N5796AS32pn6g%3D%3D&trackingId=wImoq8tfSKDu%2BzMheAi%2FDQ%3D%3D",
-    "location": "Dearborn, MI",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Lead Product Data Analyst - Digital",
-    "company": "The Coca-Cola Company",
-    "link": "https://www.linkedin.com/jobs/view/lead-product-data-analyst-digital-at-the-coca-cola-company-4502187882?position=5&pageNum=0&refId=XsUYJGK41N5796AS32pn6g%3D%3D&trackingId=sDKyL7xnnNTjfj%2Bw539Evg%3D%3D",
-    "location": "Atlanta, GA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Senior Product Analyst, Data & Analytics",
-    "company": "Anduril Industries",
-    "link": "https://www.linkedin.com/jobs/view/senior-product-analyst-data-analytics-at-anduril-industries-4503255383?position=11&pageNum=0&refId=XsUYJGK41N5796AS32pn6g%3D%3D&trackingId=FvW0dRLeocin7xmk0xbWWg%3D%3D",
-    "location": "Costa Mesa, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-16 23:55 UTC"
-  },
-  {
-    "title": "Data Engineer II, Data Engineer,Data Center Capacity Delivery",
-    "company": "Amazon",
-    "link": "https://www.amazon.jobs/en/jobs/10631052/data-engineer-ii-data-engineer-data-center-capacity-delivery",
-    "location": "US, WA, Seattle",
-    "source": "Amazon Careers",
-    "h1b_signal": true,
-    "summary": "AWS Data Center Capacity Delivery (DCCD) is looking for a Data Engineer to support data center construction globally. We work on the most challenging problems, with thousands of variables impacting th",
-    "found_at": "2026-12-16 23:55 UTC"
   }
 ]
