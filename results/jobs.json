@@ -1,5 +1,95 @@
 [
   {
+    "title": "Machine Learning Engineer, Level 5",
+    "company": "Snap Inc.",
+    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-level-5-at-snap-inc-4474555135?position=9&pageNum=0&refId=4P1rxWLDLSqRDVoK45lh%2Fg%3D%3D&trackingId=rqgcZXPkczKKdtqzHhRvmg%3D%3D",
+    "location": "Bellevue, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "EvenUp",
+    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evenup-4481152600?position=10&pageNum=0&refId=4P1rxWLDLSqRDVoK45lh%2Fg%3D%3D&trackingId=PXvsNIz7B9SnQP6j1xmfyw%3D%3D",
+    "location": "San Francisco, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "CHG Healthcare",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-at-chg-healthcare-4498559794?position=1&pageNum=0&refId=eXUj8AE4hnVvJ3husHR23w%3D%3D&trackingId=u4b5gEp0ttwtyyNhNUm3%2Bg%3D%3D",
+    "location": "Midvale, UT",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Principal Data Engineer",
+    "company": "Optum",
+    "link": "https://www.linkedin.com/jobs/view/principal-data-engineer-at-optum-4506365685?position=4&pageNum=0&refId=eXUj8AE4hnVvJ3husHR23w%3D%3D&trackingId=Q2GJc1OanIZ6gJhvfeirNw%3D%3D",
+    "location": "Eden Prairie, MN",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Rain",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-at-rain-4489263695?position=9&pageNum=0&refId=eXUj8AE4hnVvJ3husHR23w%3D%3D&trackingId=5sws%2BCHiqCUctf%2Bs%2BqWMpw%3D%3D",
+    "location": "New York, NY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Data Analyst II (Clinical Performance Metrics)",
+    "company": "The University of Texas at Austin",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-ii-clinical-performance-metrics-at-the-university-of-texas-at-austin-4506394613?position=1&pageNum=0&refId=JS6BrzPCNrVNc2Uiq1wN1w%3D%3D&trackingId=Mv8tWiWsgzaAnCVls4iI4g%3D%3D",
+    "location": "Austin, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Gift of Life Donor Program",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-gift-of-life-donor-program-4501527912?position=4&pageNum=0&refId=JS6BrzPCNrVNc2Uiq1wN1w%3D%3D&trackingId=ecKAD76uyypS%2Fq8hB5tSjg%3D%3D",
+    "location": "Philadelphia, PA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Data Scientist - Genomics - Research & Clinical Management",
+    "company": "CHOC Children's",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-genomics-research-clinical-management-at-choc-children-s-4506605517?position=5&pageNum=0&refId=JS6BrzPCNrVNc2Uiq1wN1w%3D%3D&trackingId=OWmai3AK2SamoOlnivtK0Q%3D%3D",
+    "location": "San Diego, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
+    "title": "Applied Scientist II",
+    "company": "Microsoft",
+    "link": "https://www.linkedin.com/jobs/view/applied-scientist-ii-at-microsoft-4490734710?position=12&pageNum=0&refId=Fixr%2FQSgTiHptP%2FayzeSCQ%3D%3D&trackingId=CFhDGNBELj%2BUSB1lgJ3idA%3D%3D",
+    "location": "Redmond, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-26 17:35 UTC"
+  },
+  {
     "title": "Staff, Data Scientist | Sunnyvale",
     "company": "Walmart Global Tech",
     "link": "https://www.linkedin.com/jobs/view/staff-data-scientist-sunnyvale-at-walmart-global-tech-4488275830?position=10&pageNum=0&refId=XjMqjhEQKNv5TsS7HevpkA%3D%3D&trackingId=Haqym2h5%2BdRGe%2Bz8iJUUdQ%3D%3D",
@@ -2908,95 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Behavioral Health Data Analyst",
-    "company": "Hackensack Meridian Health",
-    "link": "https://www.linkedin.com/jobs/view/behavioral-health-data-analyst-at-hackensack-meridian-health-4503398344?position=1&pageNum=0&refId=G3kpMWczZ5hZlI%2Bdaty%2FMQ%3D%3D&trackingId=RuiQ9CZYmRSmwj1YGRzsLA%3D%3D",
-    "location": "Neptune City, NJ",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Senior Data Analyst, Strategic Operations and Performance Management",
-    "company": "NYC Department of Health and Mental Hygiene",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-strategic-operations-and-performance-management-at-nyc-department-of-health-and-mental-hygiene-4502813014?position=9&pageNum=0&refId=G3kpMWczZ5hZlI%2Bdaty%2FMQ%3D%3D&trackingId=MIEI80l5firpz2wKKib7zA%3D%3D",
-    "location": "Queens, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Data Scientist Assistant I - Powers Lab",
-    "company": "Vanderbilt University Medical Center",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-assistant-i-powers-lab-at-vanderbilt-university-medical-center-4502827294?position=6&pageNum=0&refId=F%2F9vrzwtNMcPLJkS%2FiJhEQ%3D%3D&trackingId=U9nAlOxbHOfhjwc81f3ZgA%3D%3D",
-    "location": "Nashville Metropolitan Area",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Senior Data Scientist, Risk Adjustment",
-    "company": "Oscar Health",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-risk-adjustment-at-oscar-health-4486277881?position=8&pageNum=0&refId=F%2F9vrzwtNMcPLJkS%2FiJhEQ%3D%3D&trackingId=ic0%2BlvyLo0lfPIo%2Fp8ad4w%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Staff Data Scientist",
-    "company": "Render",
-    "link": "https://www.linkedin.com/jobs/view/staff-data-scientist-at-render-4502841172?position=6&pageNum=0&refId=QUUACFfXl6cJ8tsmT75aVw%3D%3D&trackingId=svuZs0kUt%2FXb%2F03klRrWxQ%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Data Scientist, Product Analytics, XBOX Growth",
-    "company": "Microsoft",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-product-analytics-xbox-growth-at-microsoft-4482473706?position=8&pageNum=0&refId=QUUACFfXl6cJ8tsmT75aVw%3D%3D&trackingId=Ccx6LshSINK3R2g%2F3aY53w%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Associate Product Analyst",
-    "company": "Sterling Bridge",
-    "link": "https://www.linkedin.com/jobs/view/associate-product-analyst-at-sterling-bridge-4502837093?position=12&pageNum=0&refId=QUUACFfXl6cJ8tsmT75aVw%3D%3D&trackingId=cZBikUAFp5HbkW5w%2FHZOZQ%3D%3D",
-    "location": "Mequon, WI",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Applied Scientist- Robotics/AI Motor, Fauna",
-    "company": "Amazon Science",
-    "link": "https://www.linkedin.com/jobs/view/applied-scientist-robotics-ai-motor-fauna-at-amazon-science-4502594815?position=12&pageNum=0&refId=yfPeNw3N7lW8lrLUyQ3Orw%3D%3D&trackingId=mqlUP%2FSvKN3KREhf%2FqMRTw%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 17:07 UTC"
-  },
-  {
-    "title": "Mid Data Engineer",
-    "company": "Ignite Digital",
-    "link": "https://www.linkedin.com/jobs/view/mid-data-engineer-at-ignite-digital-4441093307?position=12&pageNum=0&refId=JChd7587U315DwqMfLbXJQ%3D%3D&trackingId=a1J3A0%2BhnNIe%2BSKyYXcxug%3D%3D",
-    "location": "Washington DC-Baltimore Area",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 11:55 UTC"
   }
 ]
