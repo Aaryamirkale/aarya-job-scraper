@@ -1,5 +1,115 @@
 [
   {
+    "title": "Senior Data Scientist - Embedded Insights",
+    "company": "Plaid",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-embedded-insights-at-plaid-4465884835?position=2&pageNum=0&refId=9m1tkxzxSMM9xM34NF6FEQ%3D%3D&trackingId=v7s3pkZ9mB250N0GDnmgZw%3D%3D",
+    "location": "San Francisco Bay Area",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Senior Data Scientist - Product",
+    "company": "Snowflake",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-product-at-snowflake-4266589959?position=3&pageNum=0&refId=9m1tkxzxSMM9xM34NF6FEQ%3D%3D&trackingId=n9Vk3u%2BFobKJgNrVephjxQ%3D%3D",
+    "location": "Bellevue, WA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Senior Data Scientist - Intuit Customer Success",
+    "company": "Intuit",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-intuit-customer-success-at-intuit-4497750222?position=8&pageNum=0&refId=9m1tkxzxSMM9xM34NF6FEQ%3D%3D&trackingId=rdmUV5UjroD0PZX39riKrw%3D%3D",
+    "location": "San Diego, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Sr P&C Data Scientist",
+    "company": "Farm Family",
+    "link": "https://www.linkedin.com/jobs/view/sr-p-c-data-scientist-at-farm-family-4465858027?position=11&pageNum=0&refId=9m1tkxzxSMM9xM34NF6FEQ%3D%3D&trackingId=RKPUYOXrKjzQdlOzZd0ngw%3D%3D",
+    "location": "Omaha, NE",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Senior Data Scientist",
+    "company": "Deloitte",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-deloitte-4491059229?position=12&pageNum=0&refId=9m1tkxzxSMM9xM34NF6FEQ%3D%3D&trackingId=U%2Fs03vVCXxq2Z4kUho40CQ%3D%3D",
+    "location": "Arlington, VA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Machine Learning Engineer - Fraud Risk",
+    "company": "Rain",
+    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-fraud-risk-at-rain-4463914596?position=12&pageNum=0&refId=%2FrNnPzAtkNeIHvnU4BVRrw%3D%3D&trackingId=MpoM0YA584pq2zLyoBjCKw%3D%3D",
+    "location": "New York, NY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Gyga Force",
+    "link": "https://www.linkedin.com/jobs/view/data-engineer-at-gyga-force-4505514013?position=10&pageNum=0&refId=jhytij%2BM3sEzUEdy7COhlw%3D%3D&trackingId=wto4ET%2BWlML8MXDkcSmZBw%3D%3D",
+    "location": "San Diego Metropolitan Area",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Lead Data Engineer, Enterprise Platforms",
+    "company": "Raymond James",
+    "link": "https://www.linkedin.com/jobs/view/lead-data-engineer-enterprise-platforms-at-raymond-james-4488993536?position=11&pageNum=0&refId=jhytij%2BM3sEzUEdy7COhlw%3D%3D&trackingId=qFoQpIQsG0AshzpthSDyDw%3D%3D",
+    "location": "St. Petersburg, FL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Data Science Analyst II",
+    "company": "The University of Texas at Austin",
+    "link": "https://www.linkedin.com/jobs/view/data-science-analyst-ii-at-the-university-of-texas-at-austin-4506633234?position=8&pageNum=0&refId=ARExvaQGiFHyZmSB2rD7Cg%3D%3D&trackingId=qXXlMlTz69mMVIfHhyqHhw%3D%3D",
+    "location": "Austin, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Associate Applied Scientist",
+    "company": "Garner Health",
+    "link": "https://www.linkedin.com/jobs/view/associate-applied-scientist-at-garner-health-4465195772?position=9&pageNum=0&refId=ARExvaQGiFHyZmSB2rD7Cg%3D%3D&trackingId=06JvX6AL%2Bflf7fynLP2hNw%3D%3D",
+    "location": "New York, NY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
+    "title": "Clinical Data Scientist",
+    "company": "Xtalks",
+    "link": "https://www.linkedin.com/jobs/view/clinical-data-scientist-at-xtalks-4505511654?position=11&pageNum=0&refId=ARExvaQGiFHyZmSB2rD7Cg%3D%3D&trackingId=6dMY0LQ8NLLKtZGItx7AzA%3D%3D",
+    "location": "Cambridge, MA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-27 12:58 UTC"
+  },
+  {
     "title": "Manager, Data Scientist -  Alternative Data Strategy",
     "company": "Capital One",
     "link": "https://www.linkedin.com/jobs/view/manager-data-scientist-alternative-data-strategy-at-capital-one-4482491487?position=12&pageNum=0&refId=8k3Dw%2FV6um7as9hyO2Flpw%3D%3D&trackingId=nvP%2BdFZKocZDY5qpB1ekTA%3D%3D",
@@ -2888,115 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-21 05:05 UTC"
-  },
-  {
-    "title": "Mid AI/ML Engineer",
-    "company": "Ignite Digital",
-    "link": "https://www.linkedin.com/jobs/view/mid-ai-ml-engineer-at-ignite-digital-4441503012?position=7&pageNum=0&refId=k%2FdTFKaLot0OOblWiBR%2FeA%3D%3D&trackingId=YxMfgVOmO%2BUbnL5%2B%2FU5u4g%3D%3D",
-    "location": "Washington DC-Baltimore Area",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-21 05:05 UTC"
-  },
-  {
-    "title": "Data Analyst & Program Evaluation Specialist, Bureau of Communicable Diseases",
-    "company": "NYC Department of Health and Mental Hygiene",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-program-evaluation-specialist-bureau-of-communicable-diseases-at-nyc-department-of-health-and-mental-hygiene-4502834447?position=11&pageNum=0&refId=X%2FDReeog93VKC5fpRbMvGg%3D%3D&trackingId=d1KA86BuVeOB%2FLQtP2gAog%3D%3D",
-    "location": "Queens, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-21 05:05 UTC"
-  },
-  {
-    "title": "Product Analyst I- Investment Advisory",
-    "company": "Edward Jones",
-    "link": "https://www.linkedin.com/jobs/view/product-analyst-i-investment-advisory-at-edward-jones-4503617779?position=9&pageNum=0&refId=2oGmv6%2BCgNWBCWQ3UjeGGQ%3D%3D&trackingId=Wos1cucetGvF78XLercqzA%3D%3D",
-    "location": "St Louis, MO",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-21 05:05 UTC"
-  },
-  {
-    "title": "Senior Applied Scientist- Robotics/AI Motor, Fauna",
-    "company": "Amazon Science",
-    "link": "https://www.linkedin.com/jobs/view/senior-applied-scientist-robotics-ai-motor-fauna-at-amazon-science-4502847100?position=10&pageNum=0&refId=8sJUGe58o%2BSRSoc266doZg%3D%3D&trackingId=n3v8myJZCxHljua9jlQr6w%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-21 05:05 UTC"
-  },
-  {
-    "title": "Principal Associate, Data Scientist -Financial Services-Consumer Risk Modeling",
-    "company": "Capital One",
-    "link": "https://www.linkedin.com/jobs/view/principal-associate-data-scientist-financial-services-consumer-risk-modeling-at-capital-one-4488176628?position=2&pageNum=0&refId=P2KBV%2B3U54lJE4fg0WHVsA%3D%3D&trackingId=GAzqWt%2F4O55h1c8DevV9KQ%3D%3D",
-    "location": "Plano, TX",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 21:23 UTC"
-  },
-  {
-    "title": "Applied Machine Learning Engineer",
-    "company": "Quartermaster",
-    "link": "https://www.linkedin.com/jobs/view/applied-machine-learning-engineer-at-quartermaster-4469694632?position=10&pageNum=0&refId=iK1AH%2FCz%2BtuD%2F1VX9wkn%2Bg%3D%3D&trackingId=Vcr4UKeX8iDL2CKuPdyZag%3D%3D",
-    "location": "Arlington, VA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 21:23 UTC"
-  },
-  {
-    "title": "Data Analyst - College of Medicine, Tucson",
-    "company": "University of Arizona College of Medicine \u2013 Tucson",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-college-of-medicine-tucson-at-university-of-arizona-college-of-medicine-%E2%80%93-tucson-4503615105?position=6&pageNum=0&refId=mKrGPKbu0RRPI%2B0jHktfPg%3D%3D&trackingId=354bMvwknk6RWYwOrS7y3A%3D%3D",
-    "location": "Tucson, AZ",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 21:23 UTC"
-  },
-  {
-    "title": "Data Analyst",
-    "company": "Netrolynx AI",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-netrolynx-ai-4502837395?position=12&pageNum=0&refId=mKrGPKbu0RRPI%2B0jHktfPg%3D%3D&trackingId=G0kAe8i4nuvuZ6aQsLPcJA%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 21:23 UTC"
-  },
-  {
-    "title": "Senior Data Engineer",
-    "company": "Safelite",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-safelite-4480540326?position=11&pageNum=0&refId=UZ7F6sQTDGHgQvS4rnluSg%3D%3D&trackingId=FqZX%2FTfEz6duI%2B9YU%2BbJew%3D%3D",
-    "location": "Columbus, OH",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 21:23 UTC"
-  },
-  {
-    "title": "Staff Analytics Engineer",
-    "company": "Arizona State University",
-    "link": "https://www.linkedin.com/jobs/view/staff-analytics-engineer-at-arizona-state-university-4504528640?position=5&pageNum=0&refId=XsyiXmvLCRzHBXUkO5CElA%3D%3D&trackingId=7ZT2DL9jcsNdUjeM3%2B3NNA%3D%3D",
-    "location": "Scottsdale, AZ",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 21:23 UTC"
-  },
-  {
-    "title": "Senior AI and Analytics Engineer - Remote",
-    "company": "Cedars-Sinai",
-    "link": "https://www.linkedin.com/jobs/view/senior-ai-and-analytics-engineer-remote-at-cedars-sinai-4502823021?position=12&pageNum=0&refId=sjKZk%2BpsFqdzE7q3iUUAEA%3D%3D&trackingId=lVcIbpBgTEGUP48Hybg4ig%3D%3D",
-    "location": "Los Angeles, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-20 21:23 UTC"
   }
 ]
