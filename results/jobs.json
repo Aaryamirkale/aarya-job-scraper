@@ -1,5 +1,65 @@
 [
   {
+    "title": "Staff Data Scientist",
+    "company": "PayPal",
+    "link": "https://www.linkedin.com/jobs/view/staff-data-scientist-at-paypal-4499462089?position=1&pageNum=0&refId=Oaiz5Ugh8Y99%2FGItDlZT0Q%3D%3D&trackingId=51G7VM%2B7YluHUh9M8l5nrA%3D%3D",
+    "location": "San Jose, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-29 17:04 UTC"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "VIA Health Partners",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-via-health-partners-4507071058?position=11&pageNum=0&refId=Yq4GqOsLUXY7afULiI%2B3Lw%3D%3D&trackingId=B4cxEreD%2FOs645DiCVooNQ%3D%3D",
+    "location": "Charlotte, NC",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-29 17:04 UTC"
+  },
+  {
+    "title": "Business Intelligence Analyst",
+    "company": "The Forge Companies",
+    "link": "https://www.linkedin.com/jobs/view/business-intelligence-analyst-at-the-forge-companies-4499289717?position=3&pageNum=0&refId=Q82YBuyT1n7IbK%2FfWVJsqA%3D%3D&trackingId=fyMi4MFuFB%2Fdtn7JT%2FVeDw%3D%3D",
+    "location": "Mooresville, NC",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-29 17:04 UTC"
+  },
+  {
+    "title": "Senior Business Intelligence Analyst",
+    "company": "PLAYSTUDIOS",
+    "link": "https://www.linkedin.com/jobs/view/senior-business-intelligence-analyst-at-playstudios-4495441099?position=5&pageNum=0&refId=Q82YBuyT1n7IbK%2FfWVJsqA%3D%3D&trackingId=GD%2Fh4k2eWFOCujFaZmt93g%3D%3D",
+    "location": "Las Vegas, NV",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-29 17:04 UTC"
+  },
+  {
+    "title": "Data Scientist, International Seller Services",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services",
+    "location": "IN, KA, Bengaluru",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "Are you curious about turning complex data into actionable insights that shape how millions of customers experience Amazon? Do you enjoy building analytical models that solve real problems and drive m",
+    "found_at": "2026-12-29 17:04 UTC"
+  },
+  {
+    "title": "Applied Scientist II, Strategic Account Services (SAS)",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10636198/applied-scientist-ii-strategic-account-services-sas",
+    "location": "GB, London",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "Amazon Strategic Account Services (SAS) Tech is looking for an Applied Scientist to help our organization work smarter and serve more sellers. You will design and ship models that surface actionable i",
+    "found_at": "2026-12-29 17:04 UTC"
+  },
+  {
     "title": "Advanced Health Data Scientist, Lead",
     "company": "Booz Allen Hamilton",
     "link": "https://www.linkedin.com/jobs/view/advanced-health-data-scientist-lead-at-booz-allen-hamilton-4506867556?position=1&pageNum=0&refId=xZU8slNqNBimlWBJRCIhew%3D%3D&trackingId=j0i6lfBzFIuLCxQj1wvREw%3D%3D",
@@ -2938,65 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-22 22:54 UTC"
-  },
-  {
-    "title": "Data Scientist - CAHPS Member Engagement",
-    "company": "CVS Health",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-cahps-member-engagement-at-cvs-health-4505461031?position=10&pageNum=0&refId=eKbetzipYJDC7GPqcXy2Mg%3D%3D&trackingId=UtPp4dCiMl0p3ZXEVuz2JQ%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-22 22:54 UTC"
-  },
-  {
-    "title": "Applied Scientist II, Sponsored Products and Brands",
-    "company": "Amazon",
-    "link": "https://www.amazon.jobs/en/jobs/10636048/applied-scientist-ii-sponsored-products-and-brands",
-    "location": "US, NY, New York",
-    "source": "Amazon Careers",
-    "h1b_signal": true,
-    "summary": "About Sponsored Products and Brands The Sponsored Products and Brands team at Amazon Ads is re-imagining the advertising landscape through industry leading generative AI technologies, revolutionizing",
-    "found_at": "2026-12-22 22:55 UTC"
-  },
-  {
-    "title": "Senior Machine Learning Engineer",
-    "company": "Talener",
-    "link": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-at-talener-4494571414?position=1&pageNum=0&refId=u%2BrGKbSdmODNMBvd3XIlTA%3D%3D&trackingId=V6PibVW4dXTcg4A%2BE8zR5A%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-22 16:36 UTC"
-  },
-  {
-    "title": "Staff Machine Learning Engineer I",
-    "company": "Etsy",
-    "link": "https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-i-at-etsy-4466308463?position=10&pageNum=0&refId=u%2BrGKbSdmODNMBvd3XIlTA%3D%3D&trackingId=Rcj9Gan2bhf%2FEhNGhIa%2FXg%3D%3D",
-    "location": "Brooklyn, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-22 16:36 UTC"
-  },
-  {
-    "title": "Senior Data Analyst, GTM",
-    "company": "Rippling",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-gtm-at-rippling-4505193190?position=2&pageNum=0&refId=MXJF8n4WmU%2Bfd4kvYjthhQ%3D%3D&trackingId=yf16vWRheLX85pYf2x3tXQ%3D%3D",
-    "location": "San Francisco, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-22 16:36 UTC"
-  },
-  {
-    "title": "Data Analyst II",
-    "company": "University of Missouri-Columbia",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-ii-at-university-of-missouri-columbia-4503128697?position=11&pageNum=0&refId=MXJF8n4WmU%2Bfd4kvYjthhQ%3D%3D&trackingId=Eiuj1hkCe7lnimmIydeQ3g%3D%3D",
-    "location": "Columbia, MO",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-22 16:36 UTC"
   }
 ]
