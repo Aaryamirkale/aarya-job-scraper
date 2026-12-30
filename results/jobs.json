@@ -1,5 +1,95 @@
 [
   {
+    "title": "Senior Data & BI Analyst",
+    "company": "Jobgether",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-bi-analyst-at-jobgether-4506516335?position=8&pageNum=0&refId=duCWXy10sfQuX1yQc35p4A%3D%3D&trackingId=MzSpN30rlpG7olGnFSo5ww%3D%3D",
+    "location": "United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Senior Data Analyst, Enterprise FP&A",
+    "company": "VF Corporation",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-enterprise-fp-a-at-vf-corporation-4490133215?position=10&pageNum=0&refId=duCWXy10sfQuX1yQc35p4A%3D%3D&trackingId=1fh15uDA%2BmWAGjpcgwXVfg%3D%3D",
+    "location": "Denver, CO",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Data Scientist, Epic Cosmos Data Architect",
+    "company": "UT Southwestern Medical Center",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-epic-cosmos-data-architect-at-ut-southwestern-medical-center-4505389326?position=5&pageNum=0&refId=vQUXYglFXkE3Akkw1MILew%3D%3D&trackingId=L0Sz%2F5e87b3saW%2Fq47OwzA%3D%3D",
+    "location": "Dallas, TX",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Superworq",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-superworq-4506518403?position=9&pageNum=0&refId=vQUXYglFXkE3Akkw1MILew%3D%3D&trackingId=5HF4Topcvnp%2BLq5TTbYCkw%3D%3D",
+    "location": "United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Translational Research Scientist, Oncology",
+    "company": "BillionToOne",
+    "link": "https://www.linkedin.com/jobs/view/translational-research-scientist-oncology-at-billiontoone-4507353378?position=10&pageNum=0&refId=vQUXYglFXkE3Akkw1MILew%3D%3D&trackingId=eSDv1MM2z74Onhf%2BKGApUw%3D%3D",
+    "location": "Menlo Park, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Research Scientist - Mammalian Proteins",
+    "company": "ScienCell Research Laboratories",
+    "link": "https://www.linkedin.com/jobs/view/research-scientist-mammalian-proteins-at-sciencell-research-laboratories-4506556180?position=6&pageNum=0&refId=P%2BT%2BKQhykjcMiwZ2ilaZZw%3D%3D&trackingId=bY8fU91eK6PdaWrvvUYbVw%3D%3D",
+    "location": "Carlsbad, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Principal AI Security Research Scientist, New York / East Coast US, $240k-$300k ",
+    "company": "Space Executive",
+    "link": "https://www.linkedin.com/jobs/view/principal-ai-security-research-scientist-new-york-east-coast-us-%24240k-%24300k-base-%2B-bonus-%2B-equity-at-space-executive-4506541586?position=12&pageNum=0&refId=P%2BT%2BKQhykjcMiwZ2ilaZZw%3D%3D&trackingId=44lvJ7mWDjMTd9dj8Fmaqg%3D%3D",
+    "location": "New York City Metropolitan Area",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Data Engineer II, LEO GIS Geospatial Team",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team",
+    "location": "US, WA, Bellevue",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "Amazon Leo is Amazon's low Earth orbit satellite broadband network. Its mission is to deliver fast, reliable internet to customers and communities around the world, and we've designed the system with",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
+    "title": "Applied Scientist - Contextual Understanding, Fauna",
+    "company": "Amazon",
+    "link": "https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna",
+    "location": "US, NY, New York",
+    "source": "Amazon Careers",
+    "h1b_signal": true,
+    "summary": "We are seeking an Applied Scientist to build the contextual understanding that lets our intelligent robots know what is in enviornments and how it changes. You will design and deploy algorithms that d",
+    "found_at": "2026-12-30 21:10 UTC"
+  },
+  {
     "title": "Principal Data Scientist - Aetna Medicare",
     "company": "CVS Health",
     "link": "https://www.linkedin.com/jobs/view/principal-data-scientist-aetna-medicare-at-cvs-health-4507347576?position=3&pageNum=0&refId=Ie3Eglf%2FJ9Mbm1KbVQbR1g%3D%3D&trackingId=KR3pa4wmpi7V8H42Nj4CUQ%3D%3D",
@@ -2908,95 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-23 20:32 UTC"
-  },
-  {
-    "title": "Data Analyst, Product Analytics",
-    "company": "WEX",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-product-analytics-at-wex-4497252113?position=1&pageNum=0&refId=OhnyYJumkA2SgffsyouQxA%3D%3D&trackingId=J5Z6MGua6q0lyCti3AMvxQ%3D%3D",
-    "location": "Maine, United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 20:32 UTC"
-  },
-  {
-    "title": "Digital Product Analyst (Adobe Analytics)",
-    "company": "NexTech Solutions",
-    "link": "https://www.linkedin.com/jobs/view/digital-product-analyst-adobe-analytics-at-nextech-solutions-4504921590?position=3&pageNum=0&refId=OhnyYJumkA2SgffsyouQxA%3D%3D&trackingId=a0VfM5qEk7JPus%2FpFA1UHA%3D%3D",
-    "location": "Memphis, TN",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 20:32 UTC"
-  },
-  {
-    "title": "Lead Business Intelligence Analyst",
-    "company": "Flexton Inc.",
-    "link": "https://www.linkedin.com/jobs/view/lead-business-intelligence-analyst-at-flexton-inc-4505980629?position=7&pageNum=0&refId=OhnyYJumkA2SgffsyouQxA%3D%3D&trackingId=PtG63gwXoA%2BmrwM6dgZ8cQ%3D%3D",
-    "location": "Overland Park, KS",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 20:32 UTC"
-  },
-  {
-    "title": "Staff Machine Learning Engineer - AI Cloud",
-    "company": "Rippling",
-    "link": "https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-ai-cloud-at-rippling-4497237534?position=12&pageNum=0&refId=gVZ%2FNnlxFR4FTsAl7EIaaw%3D%3D&trackingId=FPE1tvwUZkfGQKmflkK29A%3D%3D",
-    "location": "San Francisco, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 13:30 UTC"
-  },
-  {
-    "title": "Customer Agentic AI Engineer",
-    "company": "Deloitte",
-    "link": "https://www.linkedin.com/jobs/view/customer-agentic-ai-engineer-at-deloitte-4496732546?position=10&pageNum=0&refId=8wL%2FfXYtMjbZpCtJvs6mWw%3D%3D&trackingId=fpTHU883UgwUR6sYvSujRQ%3D%3D",
-    "location": "Honolulu, HI",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 13:30 UTC"
-  },
-  {
-    "title": "Senior Business Intelligence Analyst",
-    "company": "Summit Companies",
-    "link": "https://www.linkedin.com/jobs/view/senior-business-intelligence-analyst-at-summit-companies-4505426739?position=12&pageNum=0&refId=MPaT210HlbhYl60KdDqnFA%3D%3D&trackingId=Z%2ButZs%2FzXcIoU9XR%2F61F%2FQ%3D%3D",
-    "location": "Mendota Heights, MN",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 13:30 UTC"
-  },
-  {
-    "title": "Sr Machine Learning Engineer - Labor Management Forecasting (Hybrid)",
-    "company": "Publix Super Markets",
-    "link": "https://www.linkedin.com/jobs/view/sr-machine-learning-engineer-labor-management-forecasting-hybrid-at-publix-super-markets-4504609063?position=10&pageNum=0&refId=DoHikzhxTUNeMaRwK6LICA%3D%3D&trackingId=clE58xKLTD4quWi5gBEidw%3D%3D",
-    "location": "Lakeland, FL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 13:30 UTC"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "EchoStar Corporation",
-    "link": "https://www.linkedin.com/jobs/view/ai-engineer-at-echostar-corporation-4471592606?position=12&pageNum=0&refId=DoHikzhxTUNeMaRwK6LICA%3D%3D&trackingId=6C9kdF6VHRjwhwLgwWJflw%3D%3D",
-    "location": "Littleton, CO",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 13:30 UTC"
-  },
-  {
-    "title": "Senior Data Analyst (Data Analyst III)",
-    "company": "Children's Wisconsin",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-data-analyst-iii-at-children-s-wisconsin-4505924189?position=1&pageNum=0&refId=9BysQ9v40KqAf%2F%2Fxfl19CQ%3D%3D&trackingId=%2FoNOZ1u7bDJy3VMUKO4fgA%3D%3D",
-    "location": "Milwaukee, WI",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-23 13:30 UTC"
   }
 ]
