@@ -1,5 +1,85 @@
 [
   {
+    "title": "Machine Learning Engineer",
+    "company": "Dollar General",
+    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-dollar-general-4507840734?position=6&pageNum=0&refId=MCBLsis05InrLy%2BVsQonDA%3D%3D&trackingId=O5SiJIXMiAyhbvuLBv3IiA%3D%3D",
+    "location": "Tennessee, United States",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
+    "title": "Data Scientist - San Diego",
+    "company": "Scripps Health",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-san-diego-at-scripps-health-4506769426?position=1&pageNum=0&refId=urf9ZyEHOMr5hKVy1o0OHQ%3D%3D&trackingId=qp4uOL9qBT6oOiP4HqVBIg%3D%3D",
+    "location": "San Diego, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
+    "title": "Translational Research Scientist, Oncology",
+    "company": "CHEManager International",
+    "link": "https://www.linkedin.com/jobs/view/translational-research-scientist-oncology-at-chemanager-international-4506751167?position=4&pageNum=0&refId=urf9ZyEHOMr5hKVy1o0OHQ%3D%3D&trackingId=15TjSc5iRCp%2FTbofWysdfg%3D%3D",
+    "location": "Menlo Park, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Morehouse School of Medicine",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-morehouse-school-of-medicine-4500429705?position=5&pageNum=0&refId=urf9ZyEHOMr5hKVy1o0OHQ%3D%3D&trackingId=6zdf6mcjVt90fKajG2G83w%3D%3D",
+    "location": "Atlanta Metropolitan Area",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
+    "title": "Senior Data Scientist",
+    "company": "Vizient",
+    "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-vizient-4463555395?position=8&pageNum=0&refId=urf9ZyEHOMr5hKVy1o0OHQ%3D%3D&trackingId=BLEt258oCZ7t7c3BUFNAtw%3D%3D",
+    "location": "Chicago, IL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
+    "title": "Associate Data Science Director",
+    "company": "Novo Nordisk",
+    "link": "https://www.linkedin.com/jobs/view/associate-data-science-director-at-novo-nordisk-4490814269?position=11&pageNum=0&refId=urf9ZyEHOMr5hKVy1o0OHQ%3D%3D&trackingId=IRZOlS1r8%2BeRS%2BmizID26Q%3D%3D",
+    "location": "Plainsboro, NJ",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
+    "title": "Applied Scientist, AWS Neuron Science - Core Algorithm",
+    "company": "Amazon Science",
+    "link": "https://www.linkedin.com/jobs/view/applied-scientist-aws-neuron-science-core-algorithm-at-amazon-science-4505772130?position=11&pageNum=0&refId=5yuHH8fvO9ld2mkgnOug2g%3D%3D&trackingId=P07%2FzOmX59sNb6l%2Fv%2BYGdg%3D%3D",
+    "location": "Cupertino, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
+    "title": "AI Applied Research Scientist",
+    "company": "Intel",
+    "link": "https://www.linkedin.com/jobs/view/ai-applied-research-scientist-at-intel-4499622108?position=12&pageNum=0&refId=5yuHH8fvO9ld2mkgnOug2g%3D%3D&trackingId=2l44Rl0CZjKzcMBm%2FvGlDg%3D%3D",
+    "location": "Hillsboro, OR",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 06:22 UTC"
+  },
+  {
     "title": "Senior AI Engineer",
     "company": "Calder Search",
     "link": "https://www.linkedin.com/jobs/view/senior-ai-engineer-at-calder-search-4505741760?position=1&pageNum=0&refId=j1Bs6dtPl0%2FS3ZWwjGCYyQ%3D%3D&trackingId=LuVtF2a5DxWNh5Wa%2BOEnRA%3D%3D",
@@ -2914,86 +2994,6 @@
     "company": "Walmart Global Tech",
     "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-fraud-risk-team-sunnyvale-at-walmart-global-tech-4487884724?position=11&pageNum=0&refId=Yl2F6tmklXn1ttj8g0koIQ%3D%3D&trackingId=QyanGoH1pE2n01blEETGqg%3D%3D",
     "location": "Sunnyvale, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "AI/ML Engineer",
-    "company": "Commence",
-    "link": "https://www.linkedin.com/jobs/view/ai-ml-engineer-at-commence-4496670229?position=5&pageNum=0&refId=SW4%2BoOHFzEjk7dgM3pI7vQ%3D%3D&trackingId=nrW8UTvbXtJrQwQ0ucwZzg%3D%3D",
-    "location": "Virginia Beach, VA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "Machine Learning Engineer 5",
-    "company": "Capital One",
-    "link": "https://www.linkedin.com/jobs/view/machine-learning-engineer-5-at-capital-one-4481586489?position=6&pageNum=0&refId=SW4%2BoOHFzEjk7dgM3pI7vQ%3D%3D&trackingId=1Z2O%2FrS5M0rbbX9r8SSzqg%3D%3D",
-    "location": "McLean, VA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "Senior Machine Learning Engineer, Pricing & Customization",
-    "company": "The Grace Hopper Program at Fullstack Academy",
-    "link": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-pricing-customization-at-the-grace-hopper-program-at-fullstack-academy-4505985916?position=11&pageNum=0&refId=SW4%2BoOHFzEjk7dgM3pI7vQ%3D%3D&trackingId=Ehd5fbN6JqIYKZEwx8OUrQ%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "Enterprise Data Analyst II (may underfill)",
-    "company": "Salt Lake City Corporation",
-    "link": "https://www.linkedin.com/jobs/view/enterprise-data-analyst-ii-may-underfill-at-salt-lake-city-corporation-4503872133?position=6&pageNum=0&refId=wl5ai%2FZSLwBz2ib%2F5gaTrQ%3D%3D&trackingId=c8VQ9ZDuIFUgw0%2BdsgVWlw%3D%3D",
-    "location": "Salt Lake City, UT",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "Platform and AI Engineer",
-    "company": "Booz Allen Hamilton",
-    "link": "https://www.linkedin.com/jobs/view/platform-and-ai-engineer-at-booz-allen-hamilton-4504922822?position=9&pageNum=0&refId=VahPDwL0P8SC1SnwWwIUaQ%3D%3D&trackingId=oe7KKcsNzk4hrqATEDVnMQ%3D%3D",
-    "location": "Honolulu, HI",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "Senior Business Intelligence Analyst",
-    "company": "Heritage Grocers Group",
-    "link": "https://www.linkedin.com/jobs/view/senior-business-intelligence-analyst-at-heritage-grocers-group-4503851335?position=12&pageNum=0&refId=PDaAIN3dLAsGJvlD2G06%2Fg%3D%3D&trackingId=7oIPIJUIGl2b%2F3wpcpqA3A%3D%3D",
-    "location": "Ontario, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "P&C Insurance Industry \u2013 Data Analytics Engineer",
-    "company": "Mutual of Enumclaw",
-    "link": "https://www.linkedin.com/jobs/view/p-c-insurance-industry-%E2%80%93-data-analytics-engineer-at-mutual-of-enumclaw-4504922956?position=4&pageNum=0&refId=GVQMi6s39EI%2BD9qCzW1AxQ%3D%3D&trackingId=VRdpvVeVuNwYHNXBzyAbvA%3D%3D",
-    "location": "Greater Seattle Area",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 01:17 UTC"
-  },
-  {
-    "title": "Lead Analytics Engineer",
-    "company": "Youth Enrichment Brands",
-    "link": "https://www.linkedin.com/jobs/view/lead-analytics-engineer-at-youth-enrichment-brands-4505953453?position=6&pageNum=0&refId=GVQMi6s39EI%2BD9qCzW1AxQ%3D%3D&trackingId=rfjKfdfB3DDkCASOW%2Ffyeg%3D%3D",
-    "location": "Dallas County, TX",
     "source": "LinkedIn",
     "h1b_signal": false,
     "summary": "",
