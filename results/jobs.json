@@ -1,5 +1,85 @@
 [
   {
+    "title": "Data Scientist",
+    "company": "Thomson Reuters",
+    "link": "https://www.linkedin.com/jobs/view/data-scientist-at-thomson-reuters-4492504779?position=9&pageNum=0&refId=sKgIqXNpyppNUC%2BSNtFYVQ%3D%3D&trackingId=qU0hTsD7hpgDy8q1jBpNcA%3D%3D",
+    "location": "Merrifield, VA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
+    "title": "Data Analyst \u2013 Federal Procurement & Operations",
+    "company": "CACI International Inc",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-%E2%80%93-federal-procurement-operations-at-caci-international-inc-4505792665?position=5&pageNum=0&refId=bjKlTdfSrxN49Ejy8FSThQ%3D%3D&trackingId=%2F%2F%2F3qmDvTKJ4wWszX9Nn0g%3D%3D",
+    "location": "Washington, DC",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
+    "title": "RESEARCH DATA ANALYST II",
+    "company": "California Correctional Health Care Services",
+    "link": "https://www.linkedin.com/jobs/view/research-data-analyst-ii-at-california-correctional-health-care-services-4507863097?position=8&pageNum=0&refId=bjKlTdfSrxN49Ejy8FSThQ%3D%3D&trackingId=qEwS9x2cq4JeAd2PzmP%2FlA%3D%3D",
+    "location": "Sacramento, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Willow Wealth",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-willow-wealth-4500853216?position=9&pageNum=0&refId=bjKlTdfSrxN49Ejy8FSThQ%3D%3D&trackingId=8li9EIvhAlK%2FUqtSua2phw%3D%3D",
+    "location": "New York, NY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
+    "title": "IT Business Intelligence Analyst",
+    "company": "DLP Capital",
+    "link": "https://www.linkedin.com/jobs/view/it-business-intelligence-analyst-at-dlp-capital-4491638747?position=4&pageNum=0&refId=41LrPo2lryKM6bGrLKhgMQ%3D%3D&trackingId=XE8DnkE0iqprQZkRnF8hBg%3D%3D",
+    "location": "St Augustine, FL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
+    "title": "Strategic Data Analyst",
+    "company": "BAE Systems, Inc.",
+    "link": "https://www.linkedin.com/jobs/view/strategic-data-analyst-at-bae-systems-inc-4491330112?position=7&pageNum=0&refId=41LrPo2lryKM6bGrLKhgMQ%3D%3D&trackingId=KwB1Qrh6VWg0F9p8HzVeTg%3D%3D",
+    "location": "Fort Wayne, IN",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
+    "title": "BI Developer",
+    "company": "Ohio Cat",
+    "link": "https://www.linkedin.com/jobs/view/bi-developer-at-ohio-cat-4506761753?position=8&pageNum=0&refId=41LrPo2lryKM6bGrLKhgMQ%3D%3D&trackingId=2jRwbs6Eo%2BsvcR8sTC%2BqGw%3D%3D",
+    "location": "Broadview Heights, OH",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
+    "title": "IT Data Analyst III",
+    "company": "SouthState Bank",
+    "link": "https://www.linkedin.com/jobs/view/it-data-analyst-iii-at-southstate-bank-4499112778?position=10&pageNum=0&refId=41LrPo2lryKM6bGrLKhgMQ%3D%3D&trackingId=q5iw7zYGIBYRU2Os%2FyKqFw%3D%3D",
+    "location": "Winter Haven, FL",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-01 23:27 UTC"
+  },
+  {
     "title": "Senior Machine Learning Engineer",
     "company": "FloQast",
     "link": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-at-floqast-4492232676?position=5&pageNum=0&refId=Wzm32LQtPv8QMepGxj3mxg%3D%3D&trackingId=3JdumsKbiKMC%2F5A10qM2OQ%3D%3D",
@@ -2918,85 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-24 18:35 UTC"
-  },
-  {
-    "title": "Public Health Data Analyst I",
-    "company": "TalentHop",
-    "link": "https://www.linkedin.com/jobs/view/public-health-data-analyst-i-at-talenthop-4504210122?position=12&pageNum=0&refId=t8nOolEtN48UBEd4MHbcvQ%3D%3D&trackingId=ADHaxo8kufpP3v7ztNvzAA%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 18:35 UTC"
-  },
-  {
-    "title": "Research Scientist Ii -Hcmg - Radc - Full-Time",
-    "company": "Rush University Medical Center",
-    "link": "https://www.linkedin.com/jobs/view/research-scientist-ii-hcmg-radc-full-time-at-rush-university-medical-center-4504998640?position=2&pageNum=0&refId=t2CFvuOf2%2BPBP8BrlVkwpg%3D%3D&trackingId=Ff97Lavblpra62E9UrigBg%3D%3D",
-    "location": "Chicago, IL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 18:35 UTC"
-  },
-  {
-    "title": "Research Scientist, Gemini Horizon, DeepMind",
-    "company": "Google DeepMind",
-    "link": "https://www.linkedin.com/jobs/view/research-scientist-gemini-horizon-deepmind-at-google-deepmind-4496969151?position=5&pageNum=0&refId=t2CFvuOf2%2BPBP8BrlVkwpg%3D%3D&trackingId=XbeX6Z5ltdv0RDMdyvy2sA%3D%3D",
-    "location": "Mountain View, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 18:35 UTC"
-  },
-  {
-    "title": "Senior Research Scientist, User Simulation and Advanced Synthetic Data Generatio",
-    "company": "NVIDIA",
-    "link": "https://www.linkedin.com/jobs/view/senior-research-scientist-user-simulation-and-advanced-synthetic-data-generation-at-nvidia-4497118412?position=12&pageNum=0&refId=t2CFvuOf2%2BPBP8BrlVkwpg%3D%3D&trackingId=Q4D4J0S3cqwxhxhmttI5Ew%3D%3D",
-    "location": "Massachusetts, United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 18:35 UTC"
-  },
-  {
-    "title": "Senior Data Engineer, Leo Telemetry Platform",
-    "company": "Amazon",
-    "link": "https://www.amazon.jobs/en/jobs/10637392/senior-data-engineer-leo-telemetry-platform",
-    "location": "US, WA, Redmond",
-    "source": "Amazon Careers",
-    "h1b_signal": true,
-    "summary": "Amazon Leo is Amazon's low Earth orbit satellite network. Our mission is to deliver fast, reliable internet connectivity to customers beyond the reach of existing networks. From individual households",
-    "found_at": "2026-12-24 18:36 UTC"
-  },
-  {
-    "title": "Data Scientist, Lead",
-    "company": "Booz Allen Hamilton",
-    "link": "https://www.linkedin.com/jobs/view/data-scientist-lead-at-booz-allen-hamilton-4504921904?position=5&pageNum=0&refId=3PEsTwNpMxqSp3aEhKHxrQ%3D%3D&trackingId=9lZGTYKzEz0EiipdaOKZOg%3D%3D",
-    "location": "Washington, DC",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 10:01 UTC"
-  },
-  {
-    "title": "Logistics Data Analyst",
-    "company": "Booz Allen Hamilton",
-    "link": "https://www.linkedin.com/jobs/view/logistics-data-analyst-at-booz-allen-hamilton-4497211938?position=12&pageNum=0&refId=XU0mrQCgzLGfHv26NJsOaw%3D%3D&trackingId=I3ObXGIHr1Ls7MSGCmAw%2FQ%3D%3D",
-    "location": "Jacksonville, NC",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 10:01 UTC"
-  },
-  {
-    "title": "AI Engineer (New Grad, 2027)",
-    "company": "Scout AI",
-    "link": "https://www.linkedin.com/jobs/view/ai-engineer-new-grad-2027-at-scout-ai-4495256726?position=9&pageNum=0&refId=N9vnXm4Klp32LFUi5cbwiw%3D%3D&trackingId=V7AHAUYYcfQZgH2iabCMyw%3D%3D",
-    "location": "Sunnyvale, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 10:01 UTC"
   }
 ]
