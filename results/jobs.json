@@ -1,5 +1,75 @@
 [
   {
+    "title": "Staff/Principal AI/ML Engineer",
+    "company": "Zus Health",
+    "link": "https://www.linkedin.com/jobs/view/staff-principal-ai-ml-engineer-at-zus-health-4481392888?position=8&pageNum=0&refId=hxWnoYS1gAO5TycuqYnF0w%3D%3D&trackingId=QuW6bJSj9DczdxyXk3tnUA%3D%3D",
+    "location": "Boston, MA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-02 13:25 UTC"
+  },
+  {
+    "title": "Advanced GenAI Engineer",
+    "company": "Honeywell Aerospace",
+    "link": "https://www.linkedin.com/jobs/view/advanced-genai-engineer-at-honeywell-aerospace-4484780288?position=11&pageNum=0&refId=hxWnoYS1gAO5TycuqYnF0w%3D%3D&trackingId=D76OgiqsAHkpUXIM3Iaq5Q%3D%3D",
+    "location": "Phoenix, AZ",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-02 13:25 UTC"
+  },
+  {
+    "title": "Principal AI Engineer",
+    "company": "New York Life",
+    "link": "https://www.linkedin.com/jobs/view/principal-ai-engineer-at-new-york-life-4459623060?position=12&pageNum=0&refId=hxWnoYS1gAO5TycuqYnF0w%3D%3D&trackingId=3LY9z9Jg3kao6VQYAYu7TA%3D%3D",
+    "location": "New York, NY",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-02 13:25 UTC"
+  },
+  {
+    "title": "Lead Analytics Engineer \u2013 Enterprise Data (Finance)",
+    "company": "Zoox",
+    "link": "https://www.linkedin.com/jobs/view/lead-analytics-engineer-%E2%80%93-enterprise-data-finance-at-zoox-4440310326?position=9&pageNum=0&refId=V%2FXDIRWZnAzWQ3B7RbDxkQ%3D%3D&trackingId=2pxGuSiAM%2FUkaexidAVxnQ%3D%3D",
+    "location": "Foster City, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-02 13:25 UTC"
+  },
+  {
+    "title": "Lead Analytics Engineer \u2013 Enterprise Data (Manufacturing and Supply Chain)",
+    "company": "Zoox",
+    "link": "https://www.linkedin.com/jobs/view/lead-analytics-engineer-%E2%80%93-enterprise-data-manufacturing-and-supply-chain-at-zoox-4501547222?position=11&pageNum=0&refId=V%2FXDIRWZnAzWQ3B7RbDxkQ%3D%3D&trackingId=QGr%2Baz1cj%2FRZdNppuin9EQ%3D%3D",
+    "location": "Foster City, CA",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-02 13:25 UTC"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Vernovis",
+    "link": "https://www.linkedin.com/jobs/view/data-analyst-at-vernovis-4492462152?position=12&pageNum=0&refId=V%2FXDIRWZnAzWQ3B7RbDxkQ%3D%3D&trackingId=Nvw5DIk3J1luOVImW%2BXJTg%3D%3D",
+    "location": "Miamisburg, OH",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-02 13:25 UTC"
+  },
+  {
+    "title": "Research Scientist, HPC/AI Research",
+    "company": "Oak Ridge National Laboratory",
+    "link": "https://www.linkedin.com/jobs/view/research-scientist-hpc-ai-research-at-oak-ridge-national-laboratory-4489795704?position=3&pageNum=0&refId=FyzFEzaff0wq1WCzAp6Ukw%3D%3D&trackingId=yAekOHIofazN1I0V23jSfA%3D%3D",
+    "location": "Oak Ridge, TN",
+    "source": "LinkedIn",
+    "h1b_signal": false,
+    "summary": "",
+    "found_at": "2027-01-02 13:25 UTC"
+  },
+  {
     "title": "Senior Data Analyst",
     "company": "AssetMark",
     "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-at-assetmark-4467792159?position=11&pageNum=0&refId=GxDdUVaj4PvfxUHg8KzSWA%3D%3D&trackingId=O8kioq29lp%2FY4WngWpXLvQ%3D%3D",
@@ -2928,75 +2998,5 @@
     "h1b_signal": false,
     "summary": "",
     "found_at": "2026-12-25 01:12 UTC"
-  },
-  {
-    "title": "Product Analyst, Commercial Insurance",
-    "company": "MGT Insurance",
-    "link": "https://www.linkedin.com/jobs/view/product-analyst-commercial-insurance-at-mgt-insurance-4435808949?position=2&pageNum=0&refId=05gl36NfeJZ%2FDbCbIM5Ixg%3D%3D&trackingId=d3mIH%2BFZvxZ2PeCaSTQA7A%3D%3D",
-    "location": "Denver, CO",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-25 01:12 UTC"
-  },
-  {
-    "title": "Product Analyst, OnPath",
-    "company": "MedRisk",
-    "link": "https://www.linkedin.com/jobs/view/product-analyst-onpath-at-medrisk-4496949876?position=4&pageNum=0&refId=05gl36NfeJZ%2FDbCbIM5Ixg%3D%3D&trackingId=LHvqWH90vBtzY3cuqCKT%2Bg%3D%3D",
-    "location": "United States",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-25 01:12 UTC"
-  },
-  {
-    "title": "AI Product Analyst",
-    "company": "Photon",
-    "link": "https://www.linkedin.com/jobs/view/ai-product-analyst-at-photon-4505209138?position=8&pageNum=0&refId=05gl36NfeJZ%2FDbCbIM5Ixg%3D%3D&trackingId=lehjI6n7OBZ6nHkWI4KT9g%3D%3D",
-    "location": "Dallas, TX",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-25 01:12 UTC"
-  },
-  {
-    "title": "Research Scientist, Polymer Chemistry",
-    "company": "Crosslinked",
-    "link": "https://www.linkedin.com/jobs/view/research-scientist-polymer-chemistry-at-crosslinked-4505229379?position=9&pageNum=0&refId=LchdgBDw4%2B8Zh%2BpeRIO7YQ%3D%3D&trackingId=YOJOd%2FXxgSHZ%2BWgLIxgwYg%3D%3D",
-    "location": "San Diego, CA",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-25 01:12 UTC"
-  },
-  {
-    "title": "Data Analyst - Python and Statistical Modeling",
-    "company": "Bunge",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-python-and-statistical-modeling-at-bunge-4488634165?position=12&pageNum=0&refId=z%2BPjRL5g%2BEjQesaIqSdTaA%3D%3D&trackingId=SgUlgKBI7eP5LCEnpb8o%2FQ%3D%3D",
-    "location": "Chesterfield, MO",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 18:35 UTC"
-  },
-  {
-    "title": "Senior Data Analyst",
-    "company": "SAP Tutorial For Free",
-    "link": "https://www.linkedin.com/jobs/view/senior-data-analyst-at-sap-tutorial-for-free-4505202454?position=1&pageNum=0&refId=KTbBQx08R8SA8Rma07UP6g%3D%3D&trackingId=TPKgQyYmsiB8MM2WZIGvfw%3D%3D",
-    "location": "New York, NY",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 18:35 UTC"
-  },
-  {
-    "title": "Data Analyst - Workday Student",
-    "company": "Rush University Medical Center",
-    "link": "https://www.linkedin.com/jobs/view/data-analyst-workday-student-at-rush-university-medical-center-4504993895?position=12&pageNum=0&refId=KTbBQx08R8SA8Rma07UP6g%3D%3D&trackingId=amS%2FUkH6Z3pzy9iktpxuAw%3D%3D",
-    "location": "Chicago, IL",
-    "source": "LinkedIn",
-    "h1b_signal": false,
-    "summary": "",
-    "found_at": "2026-12-24 18:35 UTC"
   }
 ]
